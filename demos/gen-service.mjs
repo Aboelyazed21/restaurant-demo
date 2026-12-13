@@ -316,6 +316,7 @@ const EXTRA_CSS = `
 .svc-card .big{font-size:22px; font-weight:900; margin-bottom:6px}
 .svc-card p{margin:0 auto; max-width:32ch; color:var(--muted); font-size:15px}
 .svc-btns{display:flex; flex-direction:column; gap:10px; margin-top:16px}
+.svc-ask svg{width:20px; height:20px; flex:0 0 auto}
 .svc-ask{display:flex; align-items:center; justify-content:center; gap:8px; padding:14px 18px; border-radius:999px;
   white-space:nowrap; background:var(--wa); color:#08210f; font-weight:900; font-size:15px}
 @media (min-width:560px){.svc-btns{flex-direction:row; justify-content:center}}
