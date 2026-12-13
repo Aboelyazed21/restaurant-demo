@@ -30,7 +30,9 @@ jobs:
           cp ./*.jpg public/ 2>/dev/null || true
           cp ./*.png public/ 2>/dev/null || true
           # generated demos: public/demos/<slug>/index.html
+          node demos/merge.mjs
           node demos/gen.mjs
+          node demos/gen-service.mjs
           touch public/.nojekyll
           du -sh public
           ls public/demos | head -40
