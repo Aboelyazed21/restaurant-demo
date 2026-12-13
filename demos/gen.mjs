@@ -497,6 +497,8 @@ section{padding:52px 0}
 .hrow + .hrow{border-top:1px solid rgba(255,255,255,.08)}
 .hrow b{font-weight:700}
 .hrow span{color:#c9b8a3; font-variant-numeric:tabular-nums}
+.hours-note{margin:0; padding:0 2px; font-size:13.5px; line-height:1.7; color:#c9b8a3}
+.hours-note b{color:var(--amber)}
 .status{
   display:inline-flex; align-items:center; gap:7px; font-size:12.5px; font-weight:700;
   padding:6px 12px; border-radius:999px; margin-top:4px; width:fit-content;
@@ -755,6 +757,7 @@ ${gallery}
       <div class="hours-card">
         ${hrows}
       </div>
+      <p class="hours-note"><b>المواعيد دي نموذج تجريبي</b> — أول ما توصلنا مواعيدكم الحقيقية بنحدّثها، وشارة «مفتوح دلوقتي» بتشتغل عليها.</p>
     </div>
   </section>
 
