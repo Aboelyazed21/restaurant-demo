@@ -531,3 +531,15 @@ for (const r of ROWS) {
   n++;
 }
 console.log(`generated ${n} service demos into ${OUT}/demos`);
+
+// also list the service demos on the demos index page (gen.mjs writes the restaurant list)
+const IDX = path.join(OUT, 'demos', 'index.html');
+if (fs.existsSync(IDX)) {
+  const items = ROWS.map((r) => `<li><a href="demos/${r.slug}/">${r.brand}</a> — ${r.business_type} · ${r.city}</li>`).join('\n');
+  let html = fs.readFileSync(IDX, 'utf8');
+  if (!html.includes('id="services"')) {
+    html = html.replace('</body>', `<h2 id="services" style="margin-top:2.5em">ديمو الأنشطة والخدمات</h2><ul>\n${items}\n</ul>\n</body>`);
+    fs.writeFileSync(IDX, html, 'utf8');
+    console.log(`listed ${ROWS.length} service demos on the demos index`);
+  }
+}
