@@ -3086,5 +3086,285 @@
   "pal": 4,
   "phone": "",
   "social": ""
+ },
+ {
+  "slug": "meat-party-burgers",
+  "brand": "Meat Party Burgers",
+  "area": "القاهرة الجديدة - جرانوي مول",
+  "cl": "برجر",
+  "cats": [
+   "burgers",
+   "fried",
+   "juices"
+  ],
+  "pal": 7923,
+  "phone": "",
+  "social": ""
+ },
+ {
+  "slug": "koshary-abu-alaa",
+  "brand": "كشري أبو علاء",
+  "area": "القاهرة - وسط البلد",
+  "cl": "كشري",
+  "cats": [
+   "koshary",
+   "sides",
+   "juices"
+  ],
+  "pal": 54068,
+  "phone": "201150515263",
+  "social": ""
+ },
+ {
+  "slug": "gar-al-amar-cafe",
+  "brand": "Gar Al Amar Cafe",
+  "area": "القاهرة الجديدة",
+  "cl": "كافيه",
+  "cats": [
+   "coffee_hot",
+   "desserts",
+   "juices"
+  ],
+  "pal": 54184,
+  "phone": "",
+  "social": ""
+ },
+ {
+  "slug": "floating-cups",
+  "brand": "Floating Cups",
+  "area": "القاهرة - لا فيينواز",
+  "cl": "كافيه",
+  "cats": [
+   "coffee_hot",
+   "desserts",
+   "juices"
+  ],
+  "pal": 45571,
+  "phone": "",
+  "social": ""
+ },
+ {
+  "slug": "elmnt33",
+  "brand": "ELMNT33",
+  "area": "مول مصر",
+  "cl": "مطعم وكافيه",
+  "cats": [
+   "grills",
+   "coffee_hot",
+   "desserts"
+  ],
+  "pal": 23931,
+  "phone": "",
+  "social": ""
+ },
+ {
+  "slug": "doppio",
+  "brand": "Doppio",
+  "area": "القاهرة",
+  "cl": "كافيه ومطعم",
+  "cats": [
+   "coffee_hot",
+   "grills",
+   "desserts"
+  ],
+  "pal": 6028,
+  "phone": "",
+  "social": ""
+ },
+ {
+  "slug": "salmontini-le-bistro",
+  "brand": "Salmontini Le Bistro",
+  "area": "ميفيدا ووك - القاهرة الجديدة",
+  "cl": "بيسترو",
+  "cats": [
+   "coffee_hot",
+   "breakfast",
+   "desserts"
+  ],
+  "pal": 47250,
+  "phone": "201020038362",
+  "social": ""
+ },
+ {
+  "slug": "ghazal-hadramout",
+  "brand": "غزال حضرموت",
+  "area": "السويس",
+  "cl": "مطعم",
+  "cats": [
+   "oriental",
+   "grills",
+   "sides"
+  ],
+  "pal": 42220,
+  "phone": "",
+  "social": ""
+ },
+ {
+  "slug": "el-swesy-seafood",
+  "brand": "El swesy Seafood",
+  "area": "السويس",
+  "cl": "أسماك بحرية",
+  "cats": [
+   "seafood",
+   "sides",
+   "juices"
+  ],
+  "pal": 20355,
+  "phone": "",
+  "social": ""
+ },
+ {
+  "slug": "fares-seafood-and-grill",
+  "brand": "Fares Seafood and Grill",
+  "area": "السويس",
+  "cl": "أسماك ومشويات",
+  "cats": [
+   "seafood",
+   "grills",
+   "sides"
+  ],
+  "pal": 2237,
+  "phone": "",
+  "social": ""
+ },
+ {
+  "slug": "rwash-restaurant",
+  "brand": "Rwash Restaurant",
+  "area": "السويس",
+  "cl": "مطعم",
+  "cats": [
+   "oriental",
+   "grills",
+   "sides"
+  ],
+  "pal": 54443,
+  "phone": "",
+  "social": ""
+ },
+ {
+  "slug": "american-dream-ismailia",
+  "brand": "American Dream Ismailia",
+  "area": "الإسماعيلية",
+  "cl": "مطعم وكافيه",
+  "cats": [
+   "grills",
+   "coffee_hot",
+   "desserts"
+  ],
+  "pal": 37633,
+  "phone": "",
+  "social": ""
+ },
+ {
+  "slug": "caviar-elkamash-seafood",
+  "brand": "Caviar Elkamash Seafood",
+  "area": "الإسماعيلية",
+  "cl": "أسماك بحرية",
+  "cats": [
+   "seafood",
+   "sides",
+   "juices"
+  ],
+  "pal": 28246,
+  "phone": "",
+  "social": ""
+ },
+ {
+  "slug": "nubian-dreams-restaurant-and-cafe",
+  "brand": "Nubian Dreams Restaurant & Cafe",
+  "area": "أسوان",
+  "cl": "مطعم وكافيه",
+  "cats": [
+   "grills",
+   "coffee_hot",
+   "desserts"
+  ],
+  "pal": 23947,
+  "phone": "",
+  "social": ""
+ },
+ {
+  "slug": "kana-kato-restaurant",
+  "brand": "Kana Kato Restaurant",
+  "area": "أسوان",
+  "cl": "مطعم وكافيه",
+  "cats": [
+   "grills",
+   "coffee_hot",
+   "desserts"
+  ],
+  "pal": 37988,
+  "phone": "",
+  "social": ""
+ },
+ {
+  "slug": "makka-restaurant",
+  "brand": "Makka Restaurant",
+  "area": "أسوان",
+  "cl": "مطعم",
+  "cats": [
+   "oriental",
+   "grills",
+   "sides"
+  ],
+  "pal": 19903,
+  "phone": "",
+  "social": ""
+ },
+ {
+  "slug": "pizza-bike",
+  "brand": "Pizza Bike",
+  "area": "بني سويف",
+  "cl": "بيتزا",
+  "cats": [
+   "pizza",
+   "pasta",
+   "desserts"
+  ],
+  "pal": 55080,
+  "phone": "",
+  "social": ""
+ },
+ {
+  "slug": "pubg-fried-chicken",
+  "brand": "PUBG Fried Chicken",
+  "area": "بني سويف",
+  "cl": "فرايد تشيكن",
+  "cats": [
+   "fried",
+   "sandwiches",
+   "juices"
+  ],
+  "pal": 12686,
+  "phone": "",
+  "social": ""
+ },
+ {
+  "slug": "squid-el-habar",
+  "brand": "Squid - الحبار",
+  "area": "بني سويف",
+  "cl": "سيفود",
+  "cats": [
+   "seafood",
+   "sides",
+   "juices"
+  ],
+  "pal": 40537,
+  "phone": "",
+  "social": ""
+ },
+ {
+  "slug": "chef-khamis-restaurant",
+  "brand": "Chef Khamis Restaurant",
+  "area": "بني سويف",
+  "cl": "مطعم",
+  "cats": [
+   "oriental",
+   "grills",
+   "sides"
+  ],
+  "pal": 5809,
+  "phone": "",
+  "social": ""
  }
 ]
