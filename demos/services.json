@@ -1,0 +1,119 @@
+[
+ {
+  "slug": "salon-rafat-style",
+  "brand": "صالون رأفت ستايل",
+  "city": "القاهرة",
+  "business_type": "حلاقة رجالي",
+  "phone": "201035766787",
+  "kind": "care",
+  "pal": 32893
+ },
+ {
+  "slug": "salon-shalaby",
+  "brand": "صالون شلبي",
+  "city": "حدائق أكتوبر",
+  "business_type": "صالون وحلاقة",
+  "phone": "201103426655",
+  "kind": "care",
+  "pal": 49657
+ },
+ {
+  "slug": "salon-excellence",
+  "brand": "صالون اكسلانس للرجال",
+  "city": "الشيخ زايد - سيتي مول",
+  "business_type": "حلاقة رجالي",
+  "phone": "201105758101",
+  "kind": "care",
+  "pal": 31883
+ },
+ {
+  "slug": "havana-barber-shops",
+  "brand": "Havana Barber Shops",
+  "city": "القاهرة الجديدة - هايد بارك",
+  "business_type": "حلاقة رجالي",
+  "phone": "201000005176",
+  "kind": "care",
+  "pal": 38317
+ },
+ {
+  "slug": "wash-zone",
+  "brand": "Wash Zone",
+  "city": "جسر السويس",
+  "business_type": "غسيل سيارات",
+  "phone": "201146127322",
+  "kind": "auto",
+  "pal": 42203
+ },
+ {
+  "slug": "nassim-select",
+  "brand": "Nassim Select",
+  "city": "القاهرة",
+  "business_type": "صالون",
+  "phone": "201000166364",
+  "kind": "care",
+  "pal": 50771
+ },
+ {
+  "slug": "car-pro",
+  "brand": "كار برو Car Pro",
+  "city": "مدينة نصر",
+  "business_type": "غسيل وتلميع سيارات",
+  "phone": "201039327692",
+  "kind": "auto",
+  "pal": 63608
+ },
+ {
+  "slug": "zain-smile",
+  "brand": "Zain Smile",
+  "city": "مدينة نصر والعبور والمهندسين",
+  "business_type": "عيادة أسنان",
+  "phone": "201117264382",
+  "kind": "clinic",
+  "pal": 49072
+ },
+ {
+  "slug": "mody-salon",
+  "brand": "Mody Salon",
+  "city": "مدينة بدر",
+  "business_type": "صالون",
+  "phone": "201028235788",
+  "kind": "care",
+  "pal": 62627
+ },
+ {
+  "slug": "meg-gym",
+  "brand": "MEG GYM",
+  "city": "السيدة زينب",
+  "business_type": "جيم",
+  "phone": "201042715045",
+  "kind": "care",
+  "pal": 29010
+ },
+ {
+  "slug": "the-chair-barber-studio",
+  "brand": "the chair barber studio",
+  "city": "القاهرة الجديدة",
+  "business_type": "حلاقة رجالي",
+  "phone": "201555462209",
+  "kind": "care",
+  "pal": 62144
+ },
+ {
+  "slug": "x-master",
+  "brand": "X Master",
+  "city": "مدينة السلام",
+  "business_type": "غسيل سيارات",
+  "phone": "201120426424",
+  "kind": "auto",
+  "pal": 18924
+ },
+ {
+  "slug": "ahmed-zidan",
+  "brand": "احمد زيدان Ahmed Zidan",
+  "city": "نويا بلازا - مدينة الحصري",
+  "business_type": "حلاقة رجالي",
+  "phone": "",
+  "kind": "care",
+  "pal": 39341
+ }
+]
