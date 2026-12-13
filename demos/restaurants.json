@@ -818,5 +818,425 @@
   "pal": 6,
   "phone": "",
   "social": "kosharimisr"
+ },
+ {
+  "slug": "azzaicecream",
+  "brand": "جيلاتي عزة",
+  "area": "الإسكندرية",
+  "cl": "حلويات وآيس كريم",
+  "cats": [
+   "desserts",
+   "icecream",
+   "waffles"
+  ],
+  "pal": 2,
+  "phone": "",
+  "social": "azzaicecream"
+ },
+ {
+  "slug": "alsabbahi-restaurants",
+  "brand": "مطاعم الصباحي",
+  "area": "الجيزة",
+  "cl": "مشاوي ومأكولات بحرية",
+  "cats": [
+   "grills",
+   "seafood",
+   "sides"
+  ],
+  "pal": 5,
+  "phone": "",
+  "social": "alsabbahi-restaurants"
+ },
+ {
+  "slug": "flavorbar1",
+  "brand": "فليفر بار",
+  "area": "الجيزة",
+  "cl": "كافيه",
+  "cats": [
+   "coffee_hot",
+   "coffee_cold",
+   "desserts"
+  ],
+  "pal": 1,
+  "phone": "",
+  "social": "flavorbar1"
+ },
+ {
+  "slug": "chicken-maraei",
+  "brand": "تشيكن مراعي",
+  "area": "إمبابة، الجيزة",
+  "cl": "وجبات سريعة",
+  "cats": [
+   "sandwiches",
+   "fried",
+   "sides"
+  ],
+  "pal": 4,
+  "phone": "",
+  "social": "chicken-maraei"
+ },
+ {
+  "slug": "princesscafeeg",
+  "brand": "برنسيس",
+  "area": "القاهرة",
+  "cl": "كافيه",
+  "cats": [
+   "coffee_hot",
+   "coffee_cold",
+   "desserts"
+  ],
+  "pal": 0,
+  "phone": "",
+  "social": "princesscafeeg"
+ },
+ {
+  "slug": "hashville-eg",
+  "brand": "هاشفيل",
+  "area": "الإسكندرية",
+  "cl": "وجبات سريعة",
+  "cats": [
+   "sandwiches",
+   "fried",
+   "sides"
+  ],
+  "pal": 3,
+  "phone": "",
+  "social": "hashville-eg"
+ },
+ {
+  "slug": "share3-elhamra",
+  "brand": "شارع الحمراء",
+  "area": "الشيخ زايد، الجيزة",
+  "cl": "مشاوي",
+  "cats": [
+   "grills",
+   "oriental",
+   "sides"
+  ],
+  "pal": 6,
+  "phone": "",
+  "social": "share3-elhamra"
+ },
+ {
+  "slug": "makkajuice1",
+  "brand": "عصير مكة",
+  "area": "الإسكندرية",
+  "cl": "عصائر",
+  "cats": [
+   "juices",
+   "desserts",
+   "icecream"
+  ],
+  "pal": 2,
+  "phone": "",
+  "social": "makkajuice1"
+ },
+ {
+  "slug": "maharajaeg",
+  "brand": "مهراجا",
+  "area": "الإسكندرية",
+  "cl": "مشاوي",
+  "cats": [
+   "grills",
+   "oriental",
+   "sides"
+  ],
+  "pal": 5,
+  "phone": "",
+  "social": "maharajaeg"
+ },
+ {
+  "slug": "kosharyalkhedawy",
+  "brand": "كشري الخديوي",
+  "area": "إمبابة، الجيزة",
+  "cl": "كشري",
+  "cats": [
+   "koshary",
+   "sides",
+   "juices"
+  ],
+  "pal": 1,
+  "phone": "",
+  "social": "kosharyalkhedawy"
+ },
+ {
+  "slug": "chickinworx",
+  "brand": "تشيكين وركس",
+  "area": "مدينة نصر، القاهرة",
+  "cl": "وجبات سريعة",
+  "cats": [
+   "sandwiches",
+   "fried",
+   "sides"
+  ],
+  "pal": 4,
+  "phone": "",
+  "social": "chickinworx"
+ },
+ {
+  "slug": "lavender-restaurant0",
+  "brand": "لافندر",
+  "area": "الزمالك، القاهرة",
+  "cl": "كافيه",
+  "cats": [
+   "coffee_hot",
+   "coffee_cold",
+   "desserts"
+  ],
+  "pal": 0,
+  "phone": "",
+  "social": "lavender-restaurant0"
+ },
+ {
+  "slug": "saheb-sahbo",
+  "brand": "كشري صاحب صاحبه",
+  "area": "الجيزة",
+  "cl": "كشري",
+  "cats": [
+   "koshary",
+   "sides",
+   "juices"
+  ],
+  "pal": 3,
+  "phone": "",
+  "social": "saheb-sahbo"
+ },
+ {
+  "slug": "treetrunk-korba",
+  "brand": "تري ترانك",
+  "area": "مصر الجديدة، القاهرة",
+  "cl": "كافيه",
+  "cats": [
+   "coffee_hot",
+   "coffee_cold",
+   "desserts"
+  ],
+  "pal": 6,
+  "phone": "",
+  "social": "treetrunk-korba"
+ },
+ {
+  "slug": "moullies",
+  "brand": "موليز",
+  "area": "الإسكندرية",
+  "cl": "كافيه",
+  "cats": [
+   "coffee_hot",
+   "coffee_cold",
+   "desserts"
+  ],
+  "pal": 2,
+  "phone": "",
+  "social": "moullies"
+ },
+ {
+  "slug": "elsouryrestaurant",
+  "brand": "اسماك السوري",
+  "area": "القاهرة",
+  "cl": "مأكولات بحرية",
+  "cats": [
+   "seafood",
+   "oriental",
+   "sides"
+  ],
+  "pal": 5,
+  "phone": "",
+  "social": "elsouryrestaurant"
+ },
+ {
+  "slug": "cairo-restaurant-reels",
+  "brand": "مطعم القاهرة",
+  "area": "القاهرة",
+  "cl": "مشاوي",
+  "cats": [
+   "grills",
+   "oriental",
+   "sides"
+  ],
+  "pal": 1,
+  "phone": "",
+  "social": "cairo-restaurant-reels"
+ },
+ {
+  "slug": "chinese-muslim-restaurant",
+  "brand": "المسلم الصيني",
+  "area": "مدينة نصر، القاهرة",
+  "cl": "صيني",
+  "cats": [
+   "chinese",
+   "oriental",
+   "sides"
+  ],
+  "pal": 4,
+  "phone": "",
+  "social": "chinese-muslim-restaurant"
+ },
+ {
+  "slug": "taboulaegypt",
+  "brand": "تبوله",
+  "area": "القاهرة",
+  "cl": "مشاوي",
+  "cats": [
+   "grills",
+   "oriental",
+   "sides"
+  ],
+  "pal": 0,
+  "phone": "",
+  "social": "taboulaegypt"
+ },
+ {
+  "slug": "dahab-alsham-restaurant",
+  "brand": "دهب الشام",
+  "area": "عين شمس، القاهرة",
+  "cl": "مشاوي",
+  "cats": [
+   "grills",
+   "oriental",
+   "sides"
+  ],
+  "pal": 3,
+  "phone": "",
+  "social": "dahab-alsham-restaurant"
+ },
+ {
+  "slug": "osmanly-restaurant-cafe",
+  "brand": "عثمانلي",
+  "area": "القاهرة",
+  "cl": "مشاوي",
+  "cats": [
+   "grills",
+   "oriental",
+   "sides"
+  ],
+  "pal": 6,
+  "phone": "",
+  "social": "osmanly-restaurant-cafe"
+ },
+ {
+  "slug": "julis-egy",
+  "brand": "جولي",
+  "area": "مصر الجديدة، القاهرة",
+  "cl": "كافيه",
+  "cats": [
+   "coffee_hot",
+   "coffee_cold",
+   "desserts"
+  ],
+  "pal": 2,
+  "phone": "",
+  "social": "julis-egy"
+ },
+ {
+  "slug": "malek-elrengaa",
+  "brand": "ملك الرنجة",
+  "area": "المقطم، القاهرة",
+  "cl": "مأكولات بحرية",
+  "cats": [
+   "seafood",
+   "oriental",
+   "sides"
+  ],
+  "pal": 5,
+  "phone": "",
+  "social": "malek-elrengaa"
+ },
+ {
+  "slug": "mercatoitalianoeg",
+  "brand": "ميركاتو إيطاليانو",
+  "area": "عين شمس، القاهرة",
+  "cl": "بيتزا",
+  "cats": [
+   "pizza",
+   "pasta",
+   "sides"
+  ],
+  "pal": 1,
+  "phone": "",
+  "social": "mercatoitalianoeg"
+ },
+ {
+  "slug": "citydrink-eg",
+  "brand": "سيتي درينك",
+  "area": "الجيزة",
+  "cl": "عصائر",
+  "cats": [
+   "juices",
+   "desserts",
+   "icecream"
+  ],
+  "pal": 4,
+  "phone": "",
+  "social": "citydrink-eg"
+ },
+ {
+  "slug": "darjeela",
+  "brand": "دارجيلا",
+  "area": "الشيخ زايد، الجيزة",
+  "cl": "كافيه",
+  "cats": [
+   "coffee_hot",
+   "coffee_cold",
+   "desserts"
+  ],
+  "pal": 0,
+  "phone": "",
+  "social": "darjeela"
+ },
+ {
+  "slug": "bawabat-alepo",
+  "brand": "بوابة حلب",
+  "area": "الجيزة",
+  "cl": "مشاوي",
+  "cats": [
+   "grills",
+   "oriental",
+   "sides"
+  ],
+  "pal": 3,
+  "phone": "",
+  "social": "bawabat-alepo"
+ },
+ {
+  "slug": "dahab-mix-rest",
+  "brand": "دهب ميكس",
+  "area": "طنطا",
+  "cl": "مشاوي",
+  "cats": [
+   "grills",
+   "oriental",
+   "sides"
+  ],
+  "pal": 6,
+  "phone": "",
+  "social": "dahab-mix-rest"
+ },
+ {
+  "slug": "easayiralarnab",
+  "brand": "عصائر الأرنب",
+  "area": "الإسكندرية",
+  "cl": "عصائر",
+  "cats": [
+   "juices",
+   "desserts",
+   "icecream"
+  ],
+  "pal": 2,
+  "phone": "",
+  "social": "easayiralarnab"
+ },
+ {
+  "slug": "alkhabazegy",
+  "brand": "الخباز",
+  "area": "العجوزة، الجيزة",
+  "cl": "مخبوزات",
+  "cats": [
+   "bakery",
+   "breakfast",
+   "desserts"
+  ],
+  "pal": 5,
+  "phone": "",
+  "social": "alkhabazegy"
  }
 ]
