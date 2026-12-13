@@ -527,9 +527,10 @@ function build(r, idx) {
   const photos = (r.photos && r.photos.length) ? r.photos.slice(0, 6) : pickPhotos(r.cats, idx);
   const hero = photos[0];
   const waText = `أهلاً، عايز أطلب من ${r.brand}`;
-  const wa = `https://wa.me/${r.phone}?text=${encodeURIComponent(waText)}`;
-  const tel = `tel:+${r.phone}`;
-  const phoneDisp = r.phone.replace(/^20/, "0").replace(/(\d{4})(\d{3})(\d{4})/, "$1 $2 $3");
+  const hasPhone = /^20\d{10}$/.test(String(r.phone || "").trim());
+  const wa = hasPhone ? `https://wa.me/${r.phone}?text=${encodeURIComponent(waText)}` : "";
+  const tel = hasPhone ? `tel:+${r.phone}` : "";
+  const phoneDisp = hasPhone ? r.phone.replace(/^20/, "0").replace(/(\d{4})(\d{3})(\d{4})/, "$1 $2 $3") : "";
 
   const tabs = r.cats.map((c, i) =>
     `<button class="tab" role="tab" id="tab-${i}" aria-controls="panel-${i}" aria-selected="${i === 0}">${CATS[c].name}</button>`).join("\n        ");
@@ -571,7 +572,7 @@ function build(r, idx) {
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>${r.brand} | ${r.cl} في ${area}</title>
-<meta name="description" content="${r.brand} — ${fam.tagline(area)} اطلب على واتساب في دقيقة.">
+<meta name="description" content="${r.brand} — ${fam.tagline(area)}${hasPhone ? " اطلب على واتساب في دقيقة." : ""}">
 <meta name="theme-color" content="${pal.ink}">
 <meta property="og:type" content="restaurant">
 <meta property="og:title" content="${r.brand} | ${r.cl}">
@@ -593,7 +594,7 @@ function build(r, idx) {
       ${ICON.FLAME}
       <span><b>${r.brand}</b><small>${r.cl}</small></span>
     </a>
-    <a class="call-btn" href="${tel}" aria-label="اتصل بالمطعم">${ICON.PHONE} اتصل</a>
+    ${hasPhone ? `<a class="call-btn" href="${tel}" aria-label="اتصل بالمطعم">${ICON.PHONE} اتصل</a>` : ""}
   </div>
 </header>
 
@@ -605,8 +606,8 @@ function build(r, idx) {
       <h1 class="${r.brand.length > 15 ? "xl" : r.brand.length > 11 ? "lg" : ""}">${r.brand}</h1>
       <p class="tag">${fam.tagline(area)}</p>
       <div class="hero-cta">
-        <a class="btn btn-wa" href="${wa}" target="_blank" rel="noopener">${ICON.WA} اطلب على واتساب</a>
-        <a class="btn btn-ghost" href="#menu">شوف المنيو</a>
+        ${hasPhone ? `<a class="btn btn-wa" href="${wa}" target="_blank" rel="noopener">${ICON.WA} اطلب على واتساب</a>
+        <a class="btn btn-ghost" href="#menu">شوف المنيو</a>` : `<a class="btn btn-wa" href="#menu">شوف المنيو</a>`}
       </div>
       <div class="hero-facts">
         ${facts}
@@ -667,10 +668,10 @@ ${gallery}
       <div class="loc">
         <div class="loc-card">
           <div class="loc-line">${ICON.PIN}<div><b>${r.brand}</b><span>${area}</span></div></div>
-          <div class="loc-line">${ICON.PHONE}<div><b dir="ltr">${phoneDisp}</b><span>للحجز والطلب — واتساب متاح</span></div></div>
+          ${hasPhone ? `<div class="loc-line">${ICON.PHONE}<div><b dir="ltr">${phoneDisp}</b><span>للحجز والطلب — واتساب متاح</span></div></div>` : ""}
           <div class="loc-actions">
             <a class="btn btn-dark" href="https://maps.google.com/?q=${encodeURIComponent(r.brand + " " + area)}" target="_blank" rel="noopener">الاتجاهات على الخريطة</a>
-            <a class="btn btn-outline" href="${tel}">اتصل بينا</a>
+            ${hasPhone ? `<a class="btn btn-outline" href="${tel}">اتصل بينا</a>` : ""}
           </div>
         </div>
       </div>
@@ -683,16 +684,16 @@ ${gallery}
     <div class="foot-brand">${ICON.FLAME} ${r.brand}</div>
     <div class="socials">
       ${social}
-      <a href="${wa}" target="_blank" rel="noopener" aria-label="واتساب">${ICON.WA}</a>
+      ${hasPhone ? `<a href="${wa}" target="_blank" rel="noopener" aria-label="واتساب">${ICON.WA}</a>` : ""}
     </div>
     <div class="foot-note">
-      ${area} · ${phoneDisp}<br>
+      ${area}${hasPhone ? " · " + phoneDisp : ""}<br>
       صفحة تجريبية اتعملت مخصوص لـ ${r.brand} — المنيو والصور نماذج للتوضيح وبتتبدل بصور المطعم الحقيقية.
     </div>
   </div>
 </footer>
 
-<a class="fab" id="wa" href="${wa}" target="_blank" rel="noopener" aria-label="اطلب على واتساب">${ICON.WA} اطلب على واتساب</a>
+${hasPhone ? `<a class="fab" id="wa" href="${wa}" target="_blank" rel="noopener" aria-label="اطلب على واتساب">${ICON.WA} اطلب على واتساب</a>` : ""}
 
 <script>
 (function(){
