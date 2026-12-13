@@ -1238,5 +1238,845 @@
   "pal": 5,
   "phone": "",
   "social": "alkhabazegy"
+ },
+ {
+  "slug": "blend-cosmopolitan",
+  "brand": "بليند",
+  "area": "الزمالك، القاهرة",
+  "cl": "كافيه",
+  "cats": [
+   "coffee_hot",
+   "coffee_cold",
+   "desserts"
+  ],
+  "pal": 3,
+  "phone": "",
+  "social": "blend-cosmopolitan"
+ },
+ {
+  "slug": "lalique-eg",
+  "brand": "لاليك زايد",
+  "area": "الشيخ زايد، الجيزة",
+  "cl": "كافيه",
+  "cats": [
+   "coffee_hot",
+   "coffee_cold",
+   "desserts"
+  ],
+  "pal": 1,
+  "phone": "",
+  "social": "lalique-eg"
+ },
+ {
+  "slug": "layaliarab",
+  "brand": "ليالي العرب",
+  "area": "الجيزة",
+  "cl": "مشاوي",
+  "cats": [
+   "grills",
+   "oriental",
+   "sides"
+  ],
+  "pal": 6,
+  "phone": "",
+  "social": "layaliarab"
+ },
+ {
+  "slug": "santorinicafealex",
+  "brand": "سانتوريني",
+  "area": "العطارين، الإسكندرية",
+  "cl": "كافيه",
+  "cats": [
+   "coffee_hot",
+   "coffee_cold",
+   "desserts"
+  ],
+  "pal": 4,
+  "phone": "",
+  "social": "santorinicafealex"
+ },
+ {
+  "slug": "khaledomarelhalawany",
+  "brand": "حلواني خالد عمر",
+  "area": "الإسكندرية",
+  "cl": "حلويات",
+  "cats": [
+   "desserts",
+   "icecream",
+   "waffles"
+  ],
+  "pal": 2,
+  "phone": "",
+  "social": "khaledomarelhalawany"
+ },
+ {
+  "slug": "beanos-cafe",
+  "brand": "بينوز",
+  "area": "الجيزة",
+  "cl": "كافيه",
+  "cats": [
+   "coffee_hot",
+   "coffee_cold",
+   "desserts"
+  ],
+  "pal": 0,
+  "phone": "",
+  "social": "beanos-cafe"
+ },
+ {
+  "slug": "kbdaalex",
+  "brand": "كبدة أليكس",
+  "area": "الإسكندرية",
+  "cl": "وجبات سريعة",
+  "cats": [
+   "sandwiches",
+   "fried",
+   "sides"
+  ],
+  "pal": 5,
+  "phone": "",
+  "social": "kbdaalex"
+ },
+ {
+  "slug": "cafcafe-eg",
+  "brand": "كافيه CAF",
+  "area": "الشيخ زايد، الجيزة",
+  "cl": "كافيه",
+  "cats": [
+   "coffee_hot",
+   "coffee_cold",
+   "desserts"
+  ],
+  "pal": 3,
+  "phone": "",
+  "social": "cafcafe-eg"
+ },
+ {
+  "slug": "k0shary-ashraf",
+  "brand": "كشري اشرف",
+  "area": "إمبابة، الجيزة",
+  "cl": "كشري",
+  "cats": [
+   "koshary",
+   "sides",
+   "juices"
+  ],
+  "pal": 1,
+  "phone": "",
+  "social": "k0shary-ashraf"
+ },
+ {
+  "slug": "you-caferestaurant",
+  "brand": "يو كافيه",
+  "area": "الدقي، الجيزة",
+  "cl": "كافيه",
+  "cats": [
+   "coffee_hot",
+   "coffee_cold",
+   "desserts"
+  ],
+  "pal": 6,
+  "phone": "",
+  "social": "you-caferestaurant"
+ },
+ {
+  "slug": "tagenwbramofficial",
+  "brand": "طاجن و برام",
+  "area": "القاهرة",
+  "cl": "مشاوي",
+  "cats": [
+   "grills",
+   "oriental",
+   "sides"
+  ],
+  "pal": 4,
+  "phone": "",
+  "social": "tagenwbramofficial"
+ },
+ {
+  "slug": "muscle-burger1",
+  "brand": "مصل برجر",
+  "area": "الدقي، الجيزة",
+  "cl": "برجر",
+  "cats": [
+   "burgers",
+   "fried",
+   "sides"
+  ],
+  "pal": 2,
+  "phone": "",
+  "social": "muscle-burger1"
+ },
+ {
+  "slug": "ebnhamido-eg",
+  "brand": "ابن حميدو",
+  "area": "الإسكندرية",
+  "cl": "مأكولات بحرية",
+  "cats": [
+   "seafood",
+   "oriental",
+   "sides"
+  ],
+  "pal": 0,
+  "phone": "",
+  "social": "ebnhamido-eg"
+ },
+ {
+  "slug": "abuawad001",
+  "brand": "كشري ابو عواد",
+  "area": "إمبابة، الجيزة",
+  "cl": "كشري",
+  "cats": [
+   "koshary",
+   "sides",
+   "juices"
+  ],
+  "pal": 5,
+  "phone": "",
+  "social": "abuawad001"
+ },
+ {
+  "slug": "barzilia-coffee",
+  "brand": "برازيليان كوفي",
+  "area": "عين شمس، القاهرة",
+  "cl": "كافيه",
+  "cats": [
+   "coffee_hot",
+   "coffee_cold",
+   "desserts"
+  ],
+  "pal": 3,
+  "phone": "",
+  "social": "barzilia-coffee"
+ },
+ {
+  "slug": "banana-cafe9",
+  "brand": "كافيه بانانا",
+  "area": "الإسكندرية",
+  "cl": "كافيه",
+  "cats": [
+   "coffee_hot",
+   "coffee_cold",
+   "desserts"
+  ],
+  "pal": 1,
+  "phone": "",
+  "social": "banana-cafe9"
+ },
+ {
+  "slug": "hati-elmonofy",
+  "brand": "حاتي المنوفي",
+  "area": "إمبابة، الجيزة",
+  "cl": "مشاوي",
+  "cats": [
+   "grills",
+   "oriental",
+   "sides"
+  ],
+  "pal": 6,
+  "phone": "",
+  "social": "hati-elmonofy"
+ },
+ {
+  "slug": "elemadaboatwan",
+  "brand": "كبدة ابو عطوان",
+  "area": "الإسكندرية",
+  "cl": "وجبات سريعة",
+  "cats": [
+   "sandwiches",
+   "fried",
+   "sides"
+  ],
+  "pal": 4,
+  "phone": "",
+  "social": "elemadaboatwan"
+ },
+ {
+  "slug": "trendcafe-eg",
+  "brand": "تريند كافيه",
+  "area": "عين شمس، القاهرة",
+  "cl": "كافيه",
+  "cats": [
+   "coffee_hot",
+   "coffee_cold",
+   "desserts"
+  ],
+  "pal": 2,
+  "phone": "",
+  "social": "trendcafe-eg"
+ },
+ {
+  "slug": "gadrestaurants",
+  "brand": "صدفه جاد",
+  "area": "العجوزة، الجيزة",
+  "cl": "مشاوي",
+  "cats": [
+   "grills",
+   "oriental",
+   "sides"
+  ],
+  "pal": 0,
+  "phone": "",
+  "social": "gadrestaurants"
+ },
+ {
+  "slug": "alwadyrestaurantseg",
+  "brand": "مطاعم الوادي",
+  "area": "القاهرة",
+  "cl": "مشاوي",
+  "cats": [
+   "grills",
+   "oriental",
+   "sides"
+  ],
+  "pal": 5,
+  "phone": "",
+  "social": "alwadyrestaurantseg"
+ },
+ {
+  "slug": "lucci-egy",
+  "brand": "لوتشي",
+  "area": "الزمالك، القاهرة",
+  "cl": "كافيه",
+  "cats": [
+   "coffee_hot",
+   "coffee_cold",
+   "desserts"
+  ],
+  "pal": 3,
+  "phone": "",
+  "social": "lucci-egy"
+ },
+ {
+  "slug": "1918-eg",
+  "brand": "1918",
+  "area": "طنطا",
+  "cl": "وجبات سريعة",
+  "cats": [
+   "sandwiches",
+   "fried",
+   "sides"
+  ],
+  "pal": 1,
+  "phone": "",
+  "social": "1918-eg"
+ },
+ {
+  "slug": "balad-elgharieb",
+  "brand": "بلد الغريب",
+  "area": "الدقي، الجيزة",
+  "cl": "مشاوي",
+  "cats": [
+   "grills",
+   "oriental",
+   "sides"
+  ],
+  "pal": 6,
+  "phone": "",
+  "social": "balad-elgharieb"
+ },
+ {
+  "slug": "farghallyfruits",
+  "brand": "فرغلي",
+  "area": "المعادي، القاهرة",
+  "cl": "عصائر",
+  "cats": [
+   "juices",
+   "desserts",
+   "icecream"
+  ],
+  "pal": 4,
+  "phone": "",
+  "social": "farghallyfruits"
+ },
+ {
+  "slug": "taboonrestaurant",
+  "brand": "طابون",
+  "area": "الزمالك، القاهرة",
+  "cl": "مشاوي",
+  "cats": [
+   "grills",
+   "oriental",
+   "sides"
+  ],
+  "pal": 2,
+  "phone": "",
+  "social": "taboonrestaurant"
+ },
+ {
+  "slug": "btw-bakery",
+  "brand": "بالمناسبة المخبز",
+  "area": "الإسكندرية",
+  "cl": "مخبوزات",
+  "cats": [
+   "bakery",
+   "breakfast",
+   "desserts"
+  ],
+  "pal": 0,
+  "phone": "",
+  "social": "btw-bakery"
+ },
+ {
+  "slug": "beitelezzresto",
+  "brand": "بيت العز",
+  "area": "الزمالك، القاهرة",
+  "cl": "مشاوي",
+  "cats": [
+   "grills",
+   "oriental",
+   "sides"
+  ],
+  "pal": 5,
+  "phone": "",
+  "social": "beitelezzresto"
+ },
+ {
+  "slug": "elgammalgrill",
+  "brand": "مشويات الجمال",
+  "area": "مينا البصل، الإسكندرية",
+  "cl": "مشاوي",
+  "cats": [
+   "grills",
+   "oriental",
+   "sides"
+  ],
+  "pal": 3,
+  "phone": "",
+  "social": "elgammalgrill"
+ },
+ {
+  "slug": "tawla-kafr-elsheikh",
+  "brand": "قهوة طاولة",
+  "area": "كفر الشيخ",
+  "cl": "كافيه",
+  "cats": [
+   "coffee_hot",
+   "coffee_cold",
+   "desserts"
+  ],
+  "pal": 1,
+  "phone": "",
+  "social": "tawla-kafr-elsheikh"
+ },
+ {
+  "slug": "burgerhamzway",
+  "brand": "حمزاوي",
+  "area": "مدينة نصر، القاهرة",
+  "cl": "برجر",
+  "cats": [
+   "burgers",
+   "fried",
+   "sides"
+  ],
+  "pal": 6,
+  "phone": "",
+  "social": "burgerhamzway"
+ },
+ {
+  "slug": "kosharyabomazen",
+  "brand": "كشري ابو مازن",
+  "area": "15 مايو، الجيزة",
+  "cl": "كشري",
+  "cats": [
+   "koshary",
+   "sides",
+   "juices"
+  ],
+  "pal": 4,
+  "phone": "",
+  "social": "kosharyabomazen"
+ },
+ {
+  "slug": "bakedtreats-eg",
+  "brand": "مخبوزات",
+  "area": "الإسكندرية",
+  "cl": "مخبوزات",
+  "cats": [
+   "bakery",
+   "breakfast",
+   "desserts"
+  ],
+  "pal": 2,
+  "phone": "",
+  "social": "bakedtreats-eg"
+ },
+ {
+  "slug": "aboufareselsoury",
+  "brand": "ابو فارس السوري",
+  "area": "الإسكندرية",
+  "cl": "مشاوي",
+  "cats": [
+   "grills",
+   "oriental",
+   "sides"
+  ],
+  "pal": 0,
+  "phone": "",
+  "social": "aboufareselsoury"
+ },
+ {
+  "slug": "m2kolatelsham-masr",
+  "brand": "مآكولات الشام",
+  "area": "الجيزة",
+  "cl": "مشاوي",
+  "cats": [
+   "grills",
+   "oriental",
+   "sides"
+  ],
+  "pal": 5,
+  "phone": "",
+  "social": "m2kolatelsham-masr"
+ },
+ {
+  "slug": "shaghoof",
+  "brand": "شغوف",
+  "area": "العطارين، الإسكندرية",
+  "cl": "كافيه",
+  "cats": [
+   "coffee_hot",
+   "coffee_cold",
+   "desserts"
+  ],
+  "pal": 3,
+  "phone": "",
+  "social": "shaghoof"
+ },
+ {
+  "slug": "food-corner27",
+  "brand": "فود كورنر",
+  "area": "زفتى",
+  "cl": "وجبات سريعة",
+  "cats": [
+   "sandwiches",
+   "fried",
+   "sides"
+  ],
+  "pal": 1,
+  "phone": "",
+  "social": "food-corner27"
+ },
+ {
+  "slug": "stone-egypt",
+  "brand": "ستون كوربا",
+  "area": "مصر الجديدة، القاهرة",
+  "cl": "كافيه",
+  "cats": [
+   "coffee_hot",
+   "coffee_cold",
+   "desserts"
+  ],
+  "pal": 6,
+  "phone": "",
+  "social": "stone-egypt"
+ },
+ {
+  "slug": "taboula-ismailia",
+  "brand": "تابولا اسماعيلية",
+  "area": "الإسماعيلية",
+  "cl": "وجبات سريعة",
+  "cats": [
+   "sandwiches",
+   "fried",
+   "sides"
+  ],
+  "pal": 4,
+  "phone": "",
+  "social": "taboula-ismailia"
+ },
+ {
+  "slug": "aroosdimashq",
+  "brand": "عروس دمشق",
+  "area": "المنتزة، الإسكندرية",
+  "cl": "مشاوي",
+  "cats": [
+   "grills",
+   "oriental",
+   "sides"
+  ],
+  "pal": 2,
+  "phone": "",
+  "social": "aroosdimashq"
+ },
+ {
+  "slug": "skybooalex",
+  "brand": "سكايبو",
+  "area": "الإسكندرية",
+  "cl": "كافيه",
+  "cats": [
+   "coffee_hot",
+   "coffee_cold",
+   "desserts"
+  ],
+  "pal": 0,
+  "phone": "",
+  "social": "skybooalex"
+ },
+ {
+  "slug": "oneeleven-111-kfs",
+  "brand": "وان إليفن",
+  "area": "كفر الشيخ",
+  "cl": "كافيه",
+  "cats": [
+   "coffee_hot",
+   "coffee_cold",
+   "desserts"
+  ],
+  "pal": 5,
+  "phone": "",
+  "social": "oneeleven-111-kfs"
+ },
+ {
+  "slug": "crepetomtom",
+  "brand": "توم توم",
+  "area": "المحلة الكبرى",
+  "cl": "كريب",
+  "cats": [
+   "crepe",
+   "desserts",
+   "juices"
+  ],
+  "pal": 3,
+  "phone": "",
+  "social": "crepetomtom"
+ },
+ {
+  "slug": "abokhadra1988",
+  "brand": "ابو خضره",
+  "area": "الجيزة",
+  "cl": "مشاوي",
+  "cats": [
+   "grills",
+   "oriental",
+   "sides"
+  ],
+  "pal": 1,
+  "phone": "",
+  "social": "abokhadra1988"
+ },
+ {
+  "slug": "maisonthomas1922",
+  "brand": "ميزون توماس",
+  "area": "الشيخ زايد، الجيزة",
+  "cl": "كافيه",
+  "cats": [
+   "coffee_hot",
+   "coffee_cold",
+   "desserts"
+  ],
+  "pal": 6,
+  "phone": "",
+  "social": "maisonthomas1922"
+ },
+ {
+  "slug": "pizza-master-official",
+  "brand": "بيتزا ماستر",
+  "area": "مدينة نصر، القاهرة",
+  "cl": "بيتزا",
+  "cats": [
+   "pizza",
+   "pasta",
+   "sides"
+  ],
+  "pal": 4,
+  "phone": "",
+  "social": "pizza-master-official"
+ },
+ {
+  "slug": "mestercrep",
+  "brand": "مستر كريب",
+  "area": "كفر الشيخ",
+  "cl": "كريب",
+  "cats": [
+   "crepe",
+   "desserts",
+   "juices"
+  ],
+  "pal": 2,
+  "phone": "",
+  "social": "mestercrep"
+ },
+ {
+  "slug": "alhoria-bakery",
+  "brand": "مخبوزات الحرية",
+  "area": "الدقي، الجيزة",
+  "cl": "مخبوزات",
+  "cats": [
+   "bakery",
+   "breakfast",
+   "desserts"
+  ],
+  "pal": 0,
+  "phone": "",
+  "social": "alhoria-bakery"
+ },
+ {
+  "slug": "elthawra-restaurant",
+  "brand": "الثورة",
+  "area": "منيا القمح",
+  "cl": "مشاوي",
+  "cats": [
+   "grills",
+   "oriental",
+   "sides"
+  ],
+  "pal": 5,
+  "phone": "",
+  "social": "elthawra-restaurant"
+ },
+ {
+  "slug": "mannapatisserie",
+  "brand": "مانا باتيسري",
+  "area": "الإسكندرية",
+  "cl": "حلويات",
+  "cats": [
+   "desserts",
+   "icecream",
+   "waffles"
+  ],
+  "pal": 3,
+  "phone": "",
+  "social": "mannapatisserie"
+ },
+ {
+  "slug": "la7oma-eg",
+  "brand": "لحومة",
+  "area": "المحلة الكبرى",
+  "cl": "مشاوي",
+  "cats": [
+   "grills",
+   "oriental",
+   "sides"
+  ],
+  "pal": 1,
+  "phone": "",
+  "social": "la7oma-eg"
+ },
+ {
+  "slug": "akramgadrestaurant",
+  "brand": "اكرم جاد",
+  "area": "الجيزة",
+  "cl": "مشاوي",
+  "cats": [
+   "grills",
+   "oriental",
+   "sides"
+  ],
+  "pal": 6,
+  "phone": "",
+  "social": "akramgadrestaurant"
+ },
+ {
+  "slug": "avocado-shobra",
+  "brand": "افوكادو",
+  "area": "شبرا، القاهرة",
+  "cl": "عصائر",
+  "cats": [
+   "juices",
+   "desserts",
+   "icecream"
+  ],
+  "pal": 4,
+  "phone": "",
+  "social": "avocado-shobra"
+ },
+ {
+  "slug": "byte-elgambary-elmahalla",
+  "brand": "بيت الجمبري",
+  "area": "المحلة الكبرى",
+  "cl": "مأكولات بحرية",
+  "cats": [
+   "seafood",
+   "oriental",
+   "sides"
+  ],
+  "pal": 2,
+  "phone": "",
+  "social": "byte-elgambary-elmahalla"
+ },
+ {
+  "slug": "savoy-restaurant-eg",
+  "brand": "سافوي",
+  "area": "مصر الجديدة، القاهرة",
+  "cl": "مشاوي",
+  "cats": [
+   "grills",
+   "oriental",
+   "sides"
+  ],
+  "pal": 0,
+  "phone": "",
+  "social": "savoy-restaurant-eg"
+ },
+ {
+  "slug": "doozy-cairo",
+  "brand": "دوزي",
+  "area": "القاهرة",
+  "cl": "كافيه",
+  "cats": [
+   "coffee_hot",
+   "coffee_cold",
+   "desserts"
+  ],
+  "pal": 5,
+  "phone": "",
+  "social": "doozy-cairo"
+ },
+ {
+  "slug": "elnorasrestaurant",
+  "brand": "النورس",
+  "area": "الإسماعيلية",
+  "cl": "وجبات سريعة",
+  "cats": [
+   "sandwiches",
+   "fried",
+   "sides"
+  ],
+  "pal": 3,
+  "phone": "",
+  "social": "elnorasrestaurant"
+ },
+ {
+  "slug": "elsheikhgamal-eg",
+  "brand": "الشيخ جمال",
+  "area": "طنطا",
+  "cl": "مشاوي",
+  "cats": [
+   "grills",
+   "oriental",
+   "sides"
+  ],
+  "pal": 1,
+  "phone": "",
+  "social": "elsheikhgamal-eg"
+ },
+ {
+  "slug": "kosharyaboabdo",
+  "brand": "كشري ابو عبده",
+  "area": "الإسكندرية",
+  "cl": "كشري",
+  "cats": [
+   "koshary",
+   "sides",
+   "juices"
+  ],
+  "pal": 6,
+  "phone": "",
+  "social": "kosharyaboabdo"
+ },
+ {
+  "slug": "hoorr119",
+  "brand": "حور للبيتزا",
+  "area": "السنطة",
+  "cl": "بيتزا",
+  "cats": [
+   "pizza",
+   "pasta",
+   "sides"
+  ],
+  "pal": 4,
+  "phone": "",
+  "social": "hoorr119"
  }
 ]
