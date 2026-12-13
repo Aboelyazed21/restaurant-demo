@@ -426,5 +426,397 @@
   "pal": 2,
   "phone": "",
   "social": "thebosporuseg"
+ },
+ {
+  "slug": "sherymezo5",
+  "brand": "شيري ميزو",
+  "area": "سيدي جابر، الإسكندرية",
+  "cl": "وجبات سريعة",
+  "cats": [
+   "sandwiches",
+   "fried",
+   "sides"
+  ],
+  "pal": 1,
+  "phone": "",
+  "social": "sherymezo5"
+ },
+ {
+  "slug": "wahmyburgeregypt",
+  "brand": "وهمي برجر",
+  "area": "مصر الجديدة، القاهرة",
+  "cl": "مشاوي وبرجر",
+  "cats": [
+   "burgers",
+   "grills",
+   "sides"
+  ],
+  "pal": 3,
+  "phone": "",
+  "social": "wahmyburgeregypt"
+ },
+ {
+  "slug": "crispy-tanta",
+  "brand": "كرسبي كريب",
+  "area": "طنطا",
+  "cl": "كريب ووجبات سريعة",
+  "cats": [
+   "crepe",
+   "fried",
+   "juices"
+  ],
+  "pal": 5,
+  "phone": "",
+  "social": "crispy-tanta"
+ },
+ {
+  "slug": "waelrabe02",
+  "brand": "حواوشي الربيع",
+  "area": "إمبابة، الجيزة",
+  "cl": "مشاوي",
+  "cats": [
+   "grills",
+   "oriental",
+   "sides"
+  ],
+  "pal": 0,
+  "phone": "",
+  "social": "waelrabe02"
+ },
+ {
+  "slug": "alaghaegypt",
+  "brand": "مطعم الأغا",
+  "area": "الزمالك، القاهرة",
+  "cl": "مشاوي",
+  "cats": [
+   "grills",
+   "oriental",
+   "sides"
+  ],
+  "pal": 2,
+  "phone": "",
+  "social": "alaghaegypt"
+ },
+ {
+  "slug": "shotscafeandrestaurants",
+  "brand": "شوتكس كافيه",
+  "area": "عين شمس، القاهرة",
+  "cl": "كافيه",
+  "cats": [
+   "coffee_hot",
+   "coffee_cold",
+   "desserts"
+  ],
+  "pal": 4,
+  "phone": "",
+  "social": "shotscafeandrestaurants"
+ },
+ {
+  "slug": "bait-elmashweyat",
+  "brand": "بيت المشويات",
+  "area": "المحلة الكبرى",
+  "cl": "مشاوي",
+  "cats": [
+   "grills",
+   "oriental",
+   "sides"
+  ],
+  "pal": 6,
+  "phone": "",
+  "social": "bait-elmashweyat"
+ },
+ {
+  "slug": "dodzfriedchicken1",
+  "brand": "دودز فرايد تشيكن",
+  "area": "عين شمس، القاهرة",
+  "cl": "فرايد تشيكن",
+  "cats": [
+   "fried",
+   "burgers",
+   "sides"
+  ],
+  "pal": 1,
+  "phone": "",
+  "social": "dodzfriedchicken1"
+ },
+ {
+  "slug": "pizza-elmaddina",
+  "brand": "بيتزا المدينة",
+  "area": "عين شمس، القاهرة",
+  "cl": "بيتزا",
+  "cats": [
+   "pizza",
+   "pasta",
+   "sides"
+  ],
+  "pal": 3,
+  "phone": "",
+  "social": "pizza-elmaddina"
+ },
+ {
+  "slug": "lapoireegypt",
+  "brand": "لابوار",
+  "area": "مدينة نصر، القاهرة",
+  "cl": "كافيه وحلويات",
+  "cats": [
+   "coffee_hot",
+   "desserts",
+   "waffles"
+  ],
+  "pal": 5,
+  "phone": "",
+  "social": "lapoireegypt"
+ },
+ {
+  "slug": "welatain",
+  "brand": "ولعتين",
+  "area": "المحلة الكبرى",
+  "cl": "مشاوي",
+  "cats": [
+   "grills",
+   "oriental",
+   "sides"
+  ],
+  "pal": 0,
+  "phone": "",
+  "social": "welatain"
+ },
+ {
+  "slug": "spazio-restaurant",
+  "brand": "سبازيو",
+  "area": "المحلة الكبرى",
+  "cl": "كافيه",
+  "cats": [
+   "coffee_hot",
+   "coffee_cold",
+   "desserts"
+  ],
+  "pal": 2,
+  "phone": "",
+  "social": "spazio-restaurant"
+ },
+ {
+  "slug": "alhabayeb-2",
+  "brand": "مطعم الحبايب",
+  "area": "المحلة الكبرى",
+  "cl": "مشاوي",
+  "cats": [
+   "grills",
+   "oriental",
+   "sides"
+  ],
+  "pal": 4,
+  "phone": "",
+  "social": "alhabayeb-2"
+ },
+ {
+  "slug": "urbano-cafe7",
+  "brand": "اوربانو",
+  "area": "المحلة الكبرى",
+  "cl": "كافيه",
+  "cats": [
+   "coffee_hot",
+   "coffee_cold",
+   "desserts"
+  ],
+  "pal": 6,
+  "phone": "",
+  "social": "urbano-cafe7"
+ },
+ {
+  "slug": "awafi-cafe",
+  "brand": "عوافي",
+  "area": "الشيخ زايد، الجيزة",
+  "cl": "كافيه",
+  "cats": [
+   "coffee_hot",
+   "coffee_cold",
+   "desserts"
+  ],
+  "pal": 1,
+  "phone": "",
+  "social": "awafi-cafe"
+ },
+ {
+  "slug": "schatzsocialhouse",
+  "brand": "شاتز سوشيال هاوس",
+  "area": "مصر الجديدة، القاهرة",
+  "cl": "كافيه",
+  "cats": [
+   "coffee_hot",
+   "coffee_cold",
+   "desserts"
+  ],
+  "pal": 3,
+  "phone": "",
+  "social": "schatzsocialhouse"
+ },
+ {
+  "slug": "chocology",
+  "brand": "شوكولوجي",
+  "area": "القاهرة",
+  "cl": "حلويات",
+  "cats": [
+   "desserts",
+   "icecream",
+   "waffles"
+  ],
+  "pal": 5,
+  "phone": "",
+  "social": "chocology"
+ },
+ {
+  "slug": "tabali-bistro",
+  "brand": "طابلي",
+  "area": "القاهرة",
+  "cl": "مشاوي",
+  "cats": [
+   "grills",
+   "oriental",
+   "sides"
+  ],
+  "pal": 0,
+  "phone": "",
+  "social": "tabali-bistro"
+ },
+ {
+  "slug": "foodgun-official",
+  "brand": "فود جن",
+  "area": "عين شمس، القاهرة",
+  "cl": "وجبات سريعة",
+  "cats": [
+   "sandwiches",
+   "fried",
+   "sides"
+  ],
+  "pal": 2,
+  "phone": "",
+  "social": "foodgun-official"
+ },
+ {
+  "slug": "shiko-coffee",
+  "brand": "قهوة شيكو",
+  "area": "مصر الجديدة، القاهرة",
+  "cl": "كافيه",
+  "cats": [
+   "coffee_hot",
+   "coffee_cold",
+   "desserts"
+  ],
+  "pal": 4,
+  "phone": "",
+  "social": "shiko-coffee"
+ },
+ {
+  "slug": "catchyseafood",
+  "brand": "كاتشي فيش",
+  "area": "الزمالك، القاهرة",
+  "cl": "مأكولات بحرية",
+  "cats": [
+   "seafood",
+   "oriental",
+   "sides"
+  ],
+  "pal": 6,
+  "phone": "",
+  "social": "catchyseafood"
+ },
+ {
+  "slug": "karmapoint90",
+  "brand": "كارما",
+  "area": "القاهرة",
+  "cl": "كافيه",
+  "cats": [
+   "coffee_hot",
+   "coffee_cold",
+   "desserts"
+  ],
+  "pal": 1,
+  "phone": "",
+  "social": "karmapoint90"
+ },
+ {
+  "slug": "londoncafe-eg",
+  "brand": "كافيه لندن",
+  "area": "مدينة نصر، القاهرة",
+  "cl": "كافيه",
+  "cats": [
+   "coffee_hot",
+   "coffee_cold",
+   "desserts"
+  ],
+  "pal": 3,
+  "phone": "",
+  "social": "londoncafe-eg"
+ },
+ {
+  "slug": "kababgy-masr",
+  "brand": "كبابجي مصر",
+  "area": "الزمالك، القاهرة",
+  "cl": "مشاوي",
+  "cats": [
+   "grills",
+   "oriental",
+   "sides"
+  ],
+  "pal": 5,
+  "phone": "",
+  "social": "kababgy-masr"
+ },
+ {
+  "slug": "hendqal3etalkoshary",
+  "brand": "كشري هند",
+  "area": "مدينة نصر، القاهرة",
+  "cl": "كشري",
+  "cats": [
+   "koshary",
+   "sides",
+   "juices"
+  ],
+  "pal": 0,
+  "phone": "",
+  "social": "hendqal3etalkoshary"
+ },
+ {
+  "slug": "luckyhouse-eg",
+  "brand": "لاكي هاوس",
+  "area": "القاهرة",
+  "cl": "وجبات سريعة",
+  "cats": [
+   "sandwiches",
+   "fried",
+   "sides"
+  ],
+  "pal": 2,
+  "phone": "",
+  "social": "luckyhouse-eg"
+ },
+ {
+  "slug": "gazabakery-eg",
+  "brand": "مخبز غرة",
+  "area": "مدينة نصر، القاهرة",
+  "cl": "مخبوزات",
+  "cats": [
+   "bakery",
+   "breakfast",
+   "desserts"
+  ],
+  "pal": 4,
+  "phone": "",
+  "social": "gazabakery-eg"
+ },
+ {
+  "slug": "kosharimisr",
+  "brand": "كشري مصر",
+  "area": "العجوزة، الجيزة",
+  "cl": "كشري",
+  "cats": [
+   "koshary",
+   "sides",
+   "juices"
+  ],
+  "pal": 6,
+  "phone": "",
+  "social": "kosharimisr"
  }
 ]
