@@ -315,8 +315,10 @@ const EXTRA_CSS = `
 .svc-card{background:var(--card); border:1px solid var(--line); border-radius:var(--r); padding:22px 18px; text-align:center}
 .svc-card .big{font-size:22px; font-weight:900; margin-bottom:6px}
 .svc-card p{margin:0 auto; max-width:32ch; color:var(--muted); font-size:15px}
-.svc-ask{display:inline-flex; align-items:center; gap:8px; margin-top:16px; padding:12px 18px; border-radius:999px;
-  background:var(--wa); color:#08210f; font-weight:900; font-size:15px}
+.svc-btns{display:flex; flex-direction:column; gap:10px; margin-top:16px}
+.svc-ask{display:flex; align-items:center; justify-content:center; gap:8px; padding:14px 18px; border-radius:999px;
+  white-space:nowrap; background:var(--wa); color:#08210f; font-weight:900; font-size:15px}
+@media (min-width:560px){.svc-btns{flex-direction:row; justify-content:center}}
 .svc-ask.call{background:var(--card); border:1px solid var(--line); color:var(--ink)}
 .hours-row{display:flex; justify-content:space-between; gap:12px; padding:10px 0; border-bottom:1px dashed var(--line); font-size:15px}
 .hours-row:last-child{border-bottom:0}
@@ -378,7 +380,7 @@ function build(r) {
     : `<div class="svc-card">
         <div class="big">الأسعار عند الطلب</div>
         <p>مفيش قائمة خدمات وأسعار منشورة للمكان ده. بنحط الحقيقة مش أرقام مخترعة — كلمنا ونبعتلك الخدمات والأسعار الرسمية.</p>
-        ${hasPhone ? `<div><a class="svc-ask" href="${wa}" target="_blank" rel="noopener">${ICON.WA} اسأل على واتساب</a>
+        ${hasPhone ? `<div class="svc-btns"><a class="svc-ask" href="${wa}" target="_blank" rel="noopener">${ICON.WA} اسأل على واتساب</a>
         <a class="svc-ask call" href="${tel}">${ICON.PHONE} اتصل</a></div>` : `<p style="margin-top:14px"><b>الأرقام والخدمات بتتأكد من المكان مباشرة.</b></p>`}
       </div>`;
 
