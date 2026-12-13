@@ -84,6 +84,12 @@ const CATS = {
     ["براوني", "شوكولاتة ساخنة مع آيس كريم", 85, ""],
     ["تيراميسو", "قهوة ومسكربوني", 100, ""],
     ["كيك شوكولاتة", "قطعة كبيرة", 95, ""]] },
+  sushi: { name: "سوشي", items: [
+    ["سلمون نيجيري", "٦ قطع سلمون طازة على أرز", 195, "الأكثر طلبًا"],
+    ["كاليفورنيا رول", "٨ قطع كابوريا وأفوكادو", 180, ""],
+    ["ماكي تونة", "٦ قطع تونة حمراء وأرز", 190, ""],
+    ["ساشيمي سلمون", "٦ شرائح سلمون طازة", 240, ""],
+    ["تمبورا شريمب", "٥ قطع جمبري مقرمش", 160, ""]] },
   chinese: { name: "صيني", items: [
     ["نودلز بالفراخ", "نودلز مقلية مع فراخ وخضار وصوص الصويا", 95, "الأكثر طلبًا"],
     ["أرز مقلي", "أرز بالبيض والخضار والفراخ", 75, ""],
@@ -292,6 +298,16 @@ const FAM = {
     hours: [["السبت — الخميس", "١:٠٠ ظ — ٢:٠٠ ص"], ["الجمعة", "١:٠٠ ظ — ٢:٠٠ ص"], ["التوصيل", "لحد ١:٣٠ ص"]],
     openFrom: 780, openTo: 120, openText: "مفتوح دلوقتي", closedText: "مقفول — بنفتح ١ الظهر",
   },
+  sushi: {
+    tagline: (a) => `سوشي ورولات بتتعمل طازة على الطلب في ${a}.`,
+    kicker: (a) => `${a} · مطبخ ياباني`,
+    menuhead: "سوشي ورولات طازة",
+    menusub: "الأسعار بالجنيه المصري. السوشي بيتعمل على الطلب، والتوصيل جوه المنطقة.",
+    galhead: "من المحل", hourshead: "مفتوحين كل يوم", loch: "مكاننا",
+    facts: (a) => [["CLOCK", "من ١ الضهر"], ["STAR", "بيتعمل على الطلب"], ["TRUCK", `توصيل في ${a}`]],
+    hours: [["السبت — الخميس", "١:٠٠ ظ — ١٢:٠٠ ص"], ["الجمعة", "١:٠٠ ظ — ١٢:٠٠ ص"], ["التوصيل", "لحد ١١:٣٠ م"]],
+    openFrom: 780, openTo: 0, openText: "مفتوح دلوقتي", closedText: "مقفول — بنفتح ١ الضهر",
+  },
   chinese: {
     tagline: (a) => `أكل صيني بيتعمل على الطلب، وتوصيل في ${a}.`,
     kicker: (a) => `${a} · مطبخ صيني`,
@@ -319,7 +335,7 @@ const FAMILY_OF = {
   burgers: "fastfood", fried: "fastfood", pizza: "pizza", pasta: "pizza", coffee_hot: "cafe",
   coffee_cold: "cafe", desserts: "sweets", waffles: "waffles", icecream: "sweets", bakery: "bakery",
   juices: "sweets", breakfast: "cafe", mexican: "mexican", burrito: "mexican",
-  koshary: "fastfood", crepe: "crepe", chinese: "chinese",
+  koshary: "fastfood", crepe: "crepe", chinese: "chinese", sushi: "sushi",
 };
 
 // ---------------------------------------------------------------- template
@@ -388,6 +404,7 @@ h1,h2,h3{margin:0; line-height:1.25; font-weight:900; letter-spacing:-.2px}
 .hero h1.lg{font-size:clamp(31px,9.6vw,52px); letter-spacing:-1px}
 .hero h1.xl{font-size:clamp(25px,7.6vw,40px); letter-spacing:-.8px}
 .hero h1 span{color:var(--amber)}
+.hero h1.lat{text-align:right; letter-spacing:-.8px; line-height:1.06}
 .hero p.tag{margin:14px 0 0; font-size:16px; line-height:1.65; color:#f0e7db; max-width:30ch}
 .hero-cta{display:flex; gap:10px; margin-top:24px; flex-wrap:wrap}
 .btn{
@@ -585,6 +602,7 @@ const NEWP = {
   koshary: ["36691304","9738983","7491952"],
   crepe: ["12392915","19119979","39037870"],
   chinese: ["39999747","11905679","18500865","5531093","31637793","36388454"],
+  sushi: ["36292349","4193752","11064614"],
 };
 for (const k in NEWP) PHOTOS[k] = Array.from(new Set([...NEWP[k], ...(PHOTOS[k] || [])]));
 
@@ -604,6 +622,7 @@ function build(r, idx) {
   const fam = FAM[FAMILY_OF[r.cats[0]]];
   const pal = PALETTES[r.pal % PALETTES.length];
   const area = r.area;
+  const isLatin = /[A-Za-z]/.test(r.brand) && !/[\u0600-\u06FF]/.test(r.brand);
   const photos = (r.photos && r.photos.length) ? r.photos.slice(0, 6) : pickPhotos(r.cats, idx);
   const hero = photos[0];
   const waText = `أهلاً، عايز أطلب من ${r.brand}`;
@@ -683,7 +702,7 @@ function build(r, idx) {
     <img class="bg" src="${heroImg(hero)}" alt="${CAPTIONS[r.cats[0]]} في ${r.brand}" width="800" height="1200" fetchpriority="high" decoding="async">
     <div class="wrap hero-in">
       <span class="kicker"><span class="dot"></span> ${fam.kicker(area)}</span>
-      <h1 class="${r.brand.length > 15 ? "xl" : r.brand.length > 11 ? "lg" : ""}">${r.brand}</h1>
+      <h1 class="${r.brand.length > 15 ? "xl" : r.brand.length > 11 ? "lg" : ""}${isLatin ? " lat" : ""}"${isLatin ? ' dir="ltr"' : ""}>${r.brand}</h1>
       <p class="tag">${fam.tagline(area)}</p>
       <div class="hero-cta">
         ${hasPhone ? `<a class="btn btn-wa" href="${wa}" target="_blank" rel="noopener">${ICON.WA} اطلب على واتساب</a>
