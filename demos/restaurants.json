@@ -2078,5 +2078,1013 @@
   "pal": 4,
   "phone": "",
   "social": "hoorr119"
+ },
+ {
+  "slug": "aura-cafe-restaurant",
+  "brand": "Aura Cafe & Restaurant",
+  "area": "طنطا، الغربية",
+  "cl": "كافيه",
+  "cats": [
+   "coffee_hot",
+   "coffee_cold",
+   "desserts"
+  ],
+  "pal": 1,
+  "phone": "",
+  "social": ""
+ },
+ {
+  "slug": "bab-elbahr",
+  "brand": "Bab ElBahr",
+  "area": "طنطا، الغربية",
+  "cl": "مأكولات بحرية",
+  "cats": [
+   "seafood",
+   "oriental",
+   "sides"
+  ],
+  "pal": 4,
+  "phone": "",
+  "social": ""
+ },
+ {
+  "slug": "el-watanya-restaurant",
+  "brand": "El Watanya Restaurant",
+  "area": "طنطا، الغربية",
+  "cl": "مشاوي",
+  "cats": [
+   "grills",
+   "oriental",
+   "sides"
+  ],
+  "pal": 0,
+  "phone": "",
+  "social": ""
+ },
+ {
+  "slug": "kufta-tanta",
+  "brand": "Kufta كوفتا",
+  "area": "طنطا، الغربية",
+  "cl": "مشاوي",
+  "cats": [
+   "grills",
+   "oriental",
+   "sides"
+  ],
+  "pal": 3,
+  "phone": "",
+  "social": ""
+ },
+ {
+  "slug": "olivium-lebanese-restaurant",
+  "brand": "Olivium Lebanese Restaurant",
+  "area": "طنطا، الغربية",
+  "cl": "مأكولات شرقية",
+  "cats": [
+   "oriental",
+   "grills",
+   "sides"
+  ],
+  "pal": 6,
+  "phone": "",
+  "social": ""
+ },
+ {
+  "slug": "papasito",
+  "brand": "Papasito",
+  "area": "طنطا، الغربية",
+  "cl": "كافيه",
+  "cats": [
+   "coffee_hot",
+   "coffee_cold",
+   "desserts"
+  ],
+  "pal": 2,
+  "phone": "",
+  "social": ""
+ },
+ {
+  "slug": "peaky-blinders-restaurant-cafe",
+  "brand": "Peaky Blinders Restaurant & Cafe",
+  "area": "طنطا، الغربية",
+  "cl": "كافيه",
+  "cats": [
+   "coffee_hot",
+   "coffee_cold",
+   "desserts"
+  ],
+  "pal": 5,
+  "phone": "",
+  "social": ""
+ },
+ {
+  "slug": "sheikh-jamal-restaurant",
+  "brand": "Sheikh Jamal Restaurant",
+  "area": "طنطا، الغربية",
+  "cl": "مشاوي",
+  "cats": [
+   "grills",
+   "oriental",
+   "sides"
+  ],
+  "pal": 1,
+  "phone": "",
+  "social": ""
+ },
+ {
+  "slug": "bait-elasmak-tanta",
+  "brand": "بيت الأسماك",
+  "area": "طنطا، الغربية",
+  "cl": "مأكولات بحرية",
+  "cats": [
+   "seafood",
+   "oriental",
+   "sides"
+  ],
+  "pal": 4,
+  "phone": "",
+  "social": ""
+ },
+ {
+  "slug": "si-el-sayed-tanta",
+  "brand": "سى السيد",
+  "area": "طنطا، الغربية",
+  "cl": "مأكولات شرقية",
+  "cats": [
+   "oriental",
+   "grills",
+   "sides"
+  ],
+  "pal": 0,
+  "phone": "",
+  "social": ""
+ },
+ {
+  "slug": "matam-maged-tanta",
+  "brand": "مطعم ماجد",
+  "area": "طنطا، الغربية",
+  "cl": "مشاوي",
+  "cats": [
+   "grills",
+   "oriental",
+   "sides"
+  ],
+  "pal": 3,
+  "phone": "",
+  "social": ""
+ },
+ {
+  "slug": "haram-el-hamam-tanta",
+  "brand": "هرم الحمام",
+  "area": "طنطا، الغربية",
+  "cl": "مشاوي",
+  "cats": [
+   "grills",
+   "oriental",
+   "sides"
+  ],
+  "pal": 6,
+  "phone": "",
+  "social": ""
+ },
+ {
+  "slug": "el-amin-el-seyahy-restaurant",
+  "brand": "El Amin El Seyahy Restaurant",
+  "area": "الزقازيق، الشرقية",
+  "cl": "مشاوي",
+  "cats": [
+   "grills",
+   "oriental",
+   "sides"
+  ],
+  "pal": 2,
+  "phone": "",
+  "social": ""
+ },
+ {
+  "slug": "fisherman-restaurant",
+  "brand": "Fisherman Restaurant",
+  "area": "الزقازيق، الشرقية",
+  "cl": "مأكولات بحرية",
+  "cats": [
+   "seafood",
+   "oriental",
+   "sides"
+  ],
+  "pal": 5,
+  "phone": "",
+  "social": ""
+ },
+ {
+  "slug": "haramain-restaurant",
+  "brand": "Haramain Restaurant",
+  "area": "الزقازيق، الشرقية",
+  "cl": "مشاوي",
+  "cats": [
+   "grills",
+   "oriental",
+   "sides"
+  ],
+  "pal": 1,
+  "phone": "",
+  "social": ""
+ },
+ {
+  "slug": "maxim-restaurant-and-cafe",
+  "brand": "Maxim Restaurant and Cafe",
+  "area": "الزقازيق، الشرقية",
+  "cl": "كافيه",
+  "cats": [
+   "coffee_hot",
+   "coffee_cold",
+   "desserts"
+  ],
+  "pal": 4,
+  "phone": "",
+  "social": ""
+ },
+ {
+  "slug": "the-sweet-corner",
+  "brand": "The sweet corner",
+  "area": "الزقازيق، الشرقية",
+  "cl": "حلويات",
+  "cats": [
+   "desserts",
+   "icecream",
+   "waffles"
+  ],
+  "pal": 0,
+  "phone": "",
+  "social": ""
+ },
+ {
+  "slug": "turkan-cafe-restaurant",
+  "brand": "Turkan cafe & restaurant",
+  "area": "الزقازيق، الشرقية",
+  "cl": "كافيه",
+  "cats": [
+   "coffee_hot",
+   "coffee_cold",
+   "desserts"
+  ],
+  "pal": 3,
+  "phone": "",
+  "social": ""
+ },
+ {
+  "slug": "chillin-cafe",
+  "brand": "chillin cafe",
+  "area": "الزقازيق، الشرقية",
+  "cl": "كافيه",
+  "cats": [
+   "coffee_hot",
+   "coffee_cold",
+   "desserts"
+  ],
+  "pal": 6,
+  "phone": "",
+  "social": ""
+ },
+ {
+  "slug": "reem",
+  "brand": "Reem",
+  "area": "الزقازيق، الشرقية",
+  "cl": "كافيه",
+  "cats": [
+   "coffee_hot",
+   "coffee_cold",
+   "desserts"
+  ],
+  "pal": 2,
+  "phone": "",
+  "social": ""
+ },
+ {
+  "slug": "koshary-nagmet-el-tahrir",
+  "brand": "كشري نجمة التحرير",
+  "area": "الزقازيق، الشرقية",
+  "cl": "كشري",
+  "cats": [
+   "koshary",
+   "sides",
+   "juices"
+  ],
+  "pal": 5,
+  "phone": "",
+  "social": ""
+ },
+ {
+  "slug": "marasy-bahareya",
+  "brand": "مراسى للبحريات",
+  "area": "الزقازيق، الشرقية",
+  "cl": "مأكولات بحرية",
+  "cats": [
+   "seafood",
+   "oriental",
+   "sides"
+  ],
+  "pal": 1,
+  "phone": "",
+  "social": ""
+ },
+ {
+  "slug": "amwag-restaurant",
+  "brand": "مطعم أمواج Amwag",
+  "area": "الزقازيق، الشرقية",
+  "cl": "مأكولات بحرية",
+  "cats": [
+   "seafood",
+   "oriental",
+   "sides"
+  ],
+  "pal": 4,
+  "phone": "",
+  "social": ""
+ },
+ {
+  "slug": "foul-rezk",
+  "brand": "مطعم فول رزق",
+  "area": "الزقازيق، الشرقية",
+  "cl": "مأكولات شرقية",
+  "cats": [
+   "oriental",
+   "grills",
+   "sides"
+  ],
+  "pal": 0,
+  "phone": "",
+  "social": ""
+ },
+ {
+  "slug": "mohamed-fouad",
+  "brand": "مطعم محمد فؤاد",
+  "area": "الزقازيق، الشرقية",
+  "cl": "مشاوي",
+  "cats": [
+   "grills",
+   "oriental",
+   "sides"
+  ],
+  "pal": 3,
+  "phone": "",
+  "social": ""
+ },
+ {
+  "slug": "mashawi-el-hady",
+  "brand": "مطعم مشويات الهادى",
+  "area": "الزقازيق، الشرقية",
+  "cl": "مشاوي",
+  "cats": [
+   "grills",
+   "oriental",
+   "sides"
+  ],
+  "pal": 6,
+  "phone": "",
+  "social": ""
+ },
+ {
+  "slug": "soyo",
+  "brand": "Soyo",
+  "area": "الزقازيق، الشرقية",
+  "cl": "كافيه",
+  "cats": [
+   "coffee_hot",
+   "coffee_cold",
+   "desserts"
+  ],
+  "pal": 2,
+  "phone": "",
+  "social": ""
+ },
+ {
+  "slug": "bistro-cafe",
+  "brand": "Bistro Cafe",
+  "area": "الزقازيق، الشرقية",
+  "cl": "كافيه",
+  "cats": [
+   "coffee_hot",
+   "coffee_cold",
+   "desserts"
+  ],
+  "pal": 5,
+  "phone": "",
+  "social": ""
+ },
+ {
+  "slug": "alegria",
+  "brand": "Alegria",
+  "area": "أسيوط",
+  "cl": "كافيه",
+  "cats": [
+   "coffee_hot",
+   "coffee_cold",
+   "desserts"
+  ],
+  "pal": 1,
+  "phone": "",
+  "social": ""
+ },
+ {
+  "slug": "ali-hussein-restaurant",
+  "brand": "Ali Hussein Restaurant",
+  "area": "أسيوط",
+  "cl": "مشاوي",
+  "cats": [
+   "grills",
+   "oriental",
+   "sides"
+  ],
+  "pal": 4,
+  "phone": "",
+  "social": ""
+ },
+ {
+  "slug": "bahia-restaurant",
+  "brand": "Bahia Restaurant",
+  "area": "أسيوط",
+  "cl": "مشاوي",
+  "cats": [
+   "grills",
+   "oriental",
+   "sides"
+  ],
+  "pal": 0,
+  "phone": "",
+  "social": ""
+ },
+ {
+  "slug": "butshini-cafe",
+  "brand": "Butshini Cafe",
+  "area": "أسيوط",
+  "cl": "كافيه",
+  "cats": [
+   "coffee_hot",
+   "coffee_cold",
+   "desserts"
+  ],
+  "pal": 3,
+  "phone": "",
+  "social": ""
+ },
+ {
+  "slug": "kerry-s-cafe",
+  "brand": "Kerry's Cafe",
+  "area": "أسيوط",
+  "cl": "كافيه",
+  "cats": [
+   "coffee_hot",
+   "coffee_cold",
+   "desserts"
+  ],
+  "pal": 6,
+  "phone": "",
+  "social": ""
+ },
+ {
+  "slug": "nile-valley-assiut",
+  "brand": "Nile Valley Restaurant وادى النيل",
+  "area": "أسيوط",
+  "cl": "مشاوي",
+  "cats": [
+   "grills",
+   "oriental",
+   "sides"
+  ],
+  "pal": 2,
+  "phone": "",
+  "social": ""
+ },
+ {
+  "slug": "oxygen-pizza",
+  "brand": "Oxygen Pizza",
+  "area": "أسيوط",
+  "cl": "بيتزا",
+  "cats": [
+   "pizza",
+   "pasta",
+   "sides"
+  ],
+  "pal": 5,
+  "phone": "",
+  "social": ""
+ },
+ {
+  "slug": "restaurant-talaat",
+  "brand": "Restaurant talaat",
+  "area": "أسيوط",
+  "cl": "مشاوي",
+  "cats": [
+   "grills",
+   "oriental",
+   "sides"
+  ],
+  "pal": 1,
+  "phone": "",
+  "social": ""
+ },
+ {
+  "slug": "stika-cafe-restaurant",
+  "brand": "Stika Cafe & Restaurant",
+  "area": "أسيوط",
+  "cl": "كافيه",
+  "cats": [
+   "coffee_hot",
+   "coffee_cold",
+   "desserts"
+  ],
+  "pal": 4,
+  "phone": "",
+  "social": ""
+ },
+ {
+  "slug": "tim-restaurant-cafe",
+  "brand": "TIM restaurant & cafe",
+  "area": "أسيوط",
+  "cl": "كافيه",
+  "cats": [
+   "coffee_hot",
+   "coffee_cold",
+   "desserts"
+  ],
+  "pal": 0,
+  "phone": "",
+  "social": ""
+ },
+ {
+  "slug": "pizza-italiano-assiut",
+  "brand": "بيتزا ايطاليانو",
+  "area": "أسيوط",
+  "cl": "بيتزا",
+  "cats": [
+   "pizza",
+   "pasta",
+   "sides"
+  ],
+  "pal": 3,
+  "phone": "",
+  "social": ""
+ },
+ {
+  "slug": "koshary-nagmet-el-hamsany",
+  "brand": "كشري نجمة الحمصانى",
+  "area": "أسيوط",
+  "cl": "كشري",
+  "cats": [
+   "koshary",
+   "sides",
+   "juices"
+  ],
+  "pal": 6,
+  "phone": "",
+  "social": ""
+ },
+ {
+  "slug": "el-nahl-assiut",
+  "brand": "مطعم الناحل",
+  "area": "أسيوط",
+  "cl": "مشاوي",
+  "cats": [
+   "grills",
+   "oriental",
+   "sides"
+  ],
+  "pal": 2,
+  "phone": "",
+  "social": ""
+ },
+ {
+  "slug": "makboos-assiut",
+  "brand": "مطعم مكبوس",
+  "area": "أسيوط",
+  "cl": "مأكولات شرقية",
+  "cats": [
+   "oriental",
+   "grills",
+   "sides"
+  ],
+  "pal": 5,
+  "phone": "",
+  "social": ""
+ },
+ {
+  "slug": "nour-el-din-assiut",
+  "brand": "مطعم نور الدين",
+  "area": "أسيوط",
+  "cl": "مشاوي",
+  "cats": [
+   "grills",
+   "oriental",
+   "sides"
+  ],
+  "pal": 1,
+  "phone": "",
+  "social": ""
+ },
+ {
+  "slug": "metro-pizza-assiut",
+  "brand": "مطعم وبيتزا مترو",
+  "area": "أسيوط",
+  "cl": "بيتزا",
+  "cats": [
+   "pizza",
+   "pasta",
+   "sides"
+  ],
+  "pal": 4,
+  "phone": "",
+  "social": ""
+ },
+ {
+  "slug": "abo-jalambo-restaurant",
+  "brand": "Abo jalambo Restaurant",
+  "area": "الغردقة، البحر الأحمر",
+  "cl": "مشاوي",
+  "cats": [
+   "grills",
+   "oriental",
+   "sides"
+  ],
+  "pal": 0,
+  "phone": "",
+  "social": ""
+ },
+ {
+  "slug": "al-halaka-fish-restaurant",
+  "brand": "Al Halaka Fish Restaurant",
+  "area": "الغردقة، البحر الأحمر",
+  "cl": "مأكولات بحرية",
+  "cats": [
+   "seafood",
+   "oriental",
+   "sides"
+  ],
+  "pal": 3,
+  "phone": "",
+  "social": ""
+ },
+ {
+  "slug": "barbouni-seafood",
+  "brand": "Barbouni Seafood",
+  "area": "الغردقة، البحر الأحمر",
+  "cl": "مأكولات بحرية",
+  "cats": [
+   "seafood",
+   "oriental",
+   "sides"
+  ],
+  "pal": 6,
+  "phone": "",
+  "social": ""
+ },
+ {
+  "slug": "city-fish-seafood",
+  "brand": "City Fish Seafood",
+  "area": "الغردقة، البحر الأحمر",
+  "cl": "مأكولات بحرية",
+  "cats": [
+   "seafood",
+   "oriental",
+   "sides"
+  ],
+  "pal": 2,
+  "phone": "",
+  "social": ""
+ },
+ {
+  "slug": "family-fish-restaurant",
+  "brand": "Family Fish Restaurant",
+  "area": "الغردقة، البحر الأحمر",
+  "cl": "مأكولات بحرية",
+  "cats": [
+   "seafood",
+   "oriental",
+   "sides"
+  ],
+  "pal": 5,
+  "phone": "",
+  "social": ""
+ },
+ {
+  "slug": "grill-chill",
+  "brand": "Grill & Chill",
+  "area": "الغردقة، البحر الأحمر",
+  "cl": "مشاوي",
+  "cats": [
+   "grills",
+   "oriental",
+   "sides"
+  ],
+  "pal": 1,
+  "phone": "",
+  "social": ""
+ },
+ {
+  "slug": "la-cantina-restaurant-and-bar",
+  "brand": "La Cantina Restaurant and Bar",
+  "area": "الغردقة، البحر الأحمر",
+  "cl": "كافيه",
+  "cats": [
+   "coffee_hot",
+   "coffee_cold",
+   "desserts"
+  ],
+  "pal": 4,
+  "phone": "",
+  "social": ""
+ },
+ {
+  "slug": "london-restaurant-lounge",
+  "brand": "London Restaurant & Lounge",
+  "area": "الغردقة، البحر الأحمر",
+  "cl": "كافيه",
+  "cats": [
+   "coffee_hot",
+   "coffee_cold",
+   "desserts"
+  ],
+  "pal": 0,
+  "phone": "",
+  "social": ""
+ },
+ {
+  "slug": "sokar-seafood-restaurant",
+  "brand": "Sokar Seafood Restaurant",
+  "area": "الغردقة، البحر الأحمر",
+  "cl": "مأكولات بحرية",
+  "cats": [
+   "seafood",
+   "oriental",
+   "sides"
+  ],
+  "pal": 3,
+  "phone": "",
+  "social": ""
+ },
+ {
+  "slug": "stone-restaurant-bar",
+  "brand": "Stone Restaurant & Bar",
+  "area": "الغردقة، البحر الأحمر",
+  "cl": "كافيه",
+  "cats": [
+   "coffee_hot",
+   "coffee_cold",
+   "desserts"
+  ],
+  "pal": 6,
+  "phone": "",
+  "social": ""
+ },
+ {
+  "slug": "the-yemenian-restaurant",
+  "brand": "The Yemenian restaurant",
+  "area": "الغردقة، البحر الأحمر",
+  "cl": "مأكولات شرقية",
+  "cats": [
+   "oriental",
+   "grills",
+   "sides"
+  ],
+  "pal": 2,
+  "phone": "",
+  "social": ""
+ },
+ {
+  "slug": "vanille-bar-restaurant",
+  "brand": "Vanille Bar & Restaurant",
+  "area": "الغردقة، البحر الأحمر",
+  "cl": "كافيه",
+  "cats": [
+   "coffee_hot",
+   "coffee_cold",
+   "desserts"
+  ],
+  "pal": 5,
+  "phone": "",
+  "social": ""
+ },
+ {
+  "slug": "waves-restaurant-lounge",
+  "brand": "Waves Restaurant & Lounge",
+  "area": "الغردقة، البحر الأحمر",
+  "cl": "مأكولات بحرية",
+  "cats": [
+   "seafood",
+   "oriental",
+   "sides"
+  ],
+  "pal": 1,
+  "phone": "",
+  "social": ""
+ },
+ {
+  "slug": "almustafa-fish-restaurant",
+  "brand": "Almustafa Fish Restaurant",
+  "area": "الغردقة، البحر الأحمر",
+  "cl": "مأكولات بحرية",
+  "cats": [
+   "seafood",
+   "oriental",
+   "sides"
+  ],
+  "pal": 4,
+  "phone": "",
+  "social": ""
+ },
+ {
+  "slug": "arous-elbahr",
+  "brand": "Arous Elbahr",
+  "area": "الإسكندرية",
+  "cl": "مأكولات بحرية",
+  "cats": [
+   "seafood",
+   "oriental",
+   "sides"
+  ],
+  "pal": 0,
+  "phone": "",
+  "social": ""
+ },
+ {
+  "slug": "balbaa-restaurant-sidi-beshr",
+  "brand": "BALBAA Restaurant Sidi Beshr",
+  "area": "الإسكندرية",
+  "cl": "مشاوي",
+  "cats": [
+   "grills",
+   "oriental",
+   "sides"
+  ],
+  "pal": 3,
+  "phone": "",
+  "social": ""
+ },
+ {
+  "slug": "blue-view",
+  "brand": "Blue view",
+  "area": "الإسكندرية",
+  "cl": "كافيه",
+  "cats": [
+   "coffee_hot",
+   "coffee_cold",
+   "desserts"
+  ],
+  "pal": 6,
+  "phone": "",
+  "social": ""
+ },
+ {
+  "slug": "falafel-and-beans-uncle-zaghloul",
+  "brand": "Falafel and Beans Uncle Zaghloul",
+  "area": "الإسكندرية",
+  "cl": "مأكولات شرقية",
+  "cats": [
+   "oriental",
+   "grills",
+   "sides"
+  ],
+  "pal": 2,
+  "phone": "",
+  "social": ""
+ },
+ {
+  "slug": "ma-sera-restaurant",
+  "brand": "Ma sera restaurant",
+  "area": "الإسكندرية",
+  "cl": "مشاوي",
+  "cats": [
+   "grills",
+   "oriental",
+   "sides"
+  ],
+  "pal": 5,
+  "phone": "",
+  "social": ""
+ },
+ {
+  "slug": "puka-restaurant-cafe",
+  "brand": "PUKA Restaurant & Cafe",
+  "area": "الإسكندرية",
+  "cl": "كافيه",
+  "cats": [
+   "coffee_hot",
+   "coffee_cold",
+   "desserts"
+  ],
+  "pal": 1,
+  "phone": "",
+  "social": ""
+ },
+ {
+  "slug": "pablo-cafe-restaurant",
+  "brand": "Pablo Cafe & Restaurant",
+  "area": "الإسكندرية",
+  "cl": "كافيه",
+  "cats": [
+   "coffee_hot",
+   "coffee_cold",
+   "desserts"
+  ],
+  "pal": 4,
+  "phone": "",
+  "social": ""
+ },
+ {
+  "slug": "samak-bahr-alex",
+  "brand": "Samak ba7r سمك بحر",
+  "area": "الإسكندرية",
+  "cl": "مأكولات بحرية",
+  "cats": [
+   "seafood",
+   "oriental",
+   "sides"
+  ],
+  "pal": 0,
+  "phone": "",
+  "social": ""
+ },
+ {
+  "slug": "sidra-by-the-citadel",
+  "brand": "Sidra By The Citadel",
+  "area": "الإسكندرية",
+  "cl": "كافيه",
+  "cats": [
+   "coffee_hot",
+   "coffee_cold",
+   "desserts"
+  ],
+  "pal": 3,
+  "phone": "",
+  "social": ""
+ },
+ {
+  "slug": "sumi-sushi",
+  "brand": "Sumi Sushi",
+  "area": "الإسكندرية",
+  "cl": "سوشي",
+  "cats": [
+   "sushi",
+   "seafood",
+   "juices"
+  ],
+  "pal": 6,
+  "phone": "",
+  "social": ""
+ },
+ {
+  "slug": "old-street-cafe-and-restaurant",
+  "brand": "old street cafe and restaurant",
+  "area": "الإسكندرية",
+  "cl": "كافيه",
+  "cats": [
+   "coffee_hot",
+   "coffee_cold",
+   "desserts"
+  ],
+  "pal": 2,
+  "phone": "",
+  "social": ""
+ },
+ {
+  "slug": "kebab-ozy-alex",
+  "brand": "كباب اوزى",
+  "area": "الإسكندرية",
+  "cl": "مشاوي",
+  "cats": [
+   "grills",
+   "oriental",
+   "sides"
+  ],
+  "pal": 5,
+  "phone": "",
+  "social": ""
+ },
+ {
+  "slug": "lokmet-bahr-alex",
+  "brand": "لقمة بحر للمأكولات البحرية",
+  "area": "الإسكندرية",
+  "cl": "مأكولات بحرية",
+  "cats": [
+   "seafood",
+   "oriental",
+   "sides"
+  ],
+  "pal": 1,
+  "phone": "",
+  "social": ""
+ },
+ {
+  "slug": "el-baraka-mandara",
+  "brand": "مطعم البركة المندرة",
+  "area": "الإسكندرية",
+  "cl": "مشاوي",
+  "cats": [
+   "grills",
+   "oriental",
+   "sides"
+  ],
+  "pal": 4,
+  "phone": "",
+  "social": ""
  }
 ]
