@@ -791,6 +791,18 @@ ${hasPhone ? `<a class="fab" id="wa" href="${wa}" target="_blank" rel="noopener"
   }
 })();
 </script>
+<script>
+(function(){try{
+  var secs=[].slice.call(document.querySelectorAll('main > section:not(.hero)'));
+  if(!('IntersectionObserver' in window)) return;
+  if(window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  secs.forEach(function(x){x.classList.add('reveal')});
+  var io=new IntersectionObserver(function(en){
+    en.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} });
+  },{threshold:.08, rootMargin:'0px 0px -30px 0px'});
+  secs.forEach(function(x){io.observe(x)});
+}catch(e){}})();
+</script>
 </body>
 </html>
 `;
@@ -809,17 +821,6 @@ RESTAURANTS.forEach((r, i) => {
 const links = RESTAURANTS.map((r) => `<li><a href="demos/${r.slug}/">${r.brand}</a> — ${r.cl} · ${r.area}</li>`).join("\n");
 fs.writeFileSync(path.join(OUT, "demos", "index.html"),
   `<!doctype html><html lang="ar" dir="rtl"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>الديمو</title><body style="font-family:system-ui;padding:24px;line-height:2"><h1>ديمو المطاعم</h1><ul>${links}</ul><script>
-(function(){try{
-  var secs=[].slice.call(document.querySelectorAll('main > section:not(.hero)'));
-  if(!('IntersectionObserver' in window)) return;
-  if(window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-  secs.forEach(function(x){x.classList.add('reveal')});
-  var io=new IntersectionObserver(function(en){
-    en.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} });
-  },{threshold:.08, rootMargin:'0px 0px -30px 0px'});
-  secs.forEach(function(x){io.observe(x)});
-}catch(e){}})();
-</script>
+<title>الديمو</title><body style="font-family:system-ui;padding:24px;line-height:2"><h1>ديمو المطاعم</h1><ul>${links}</ul>
 </body></html>`, "utf8");
 console.log(`generated ${n} demos into ${OUT}/demos`);
