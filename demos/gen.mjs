@@ -336,7 +336,7 @@ h1,h2,h3{margin:0; line-height:1.25; font-weight:900; letter-spacing:-.2px}
   content:""; position:absolute; inset:0; z-index:1; pointer-events:none;
   background:linear-gradient(180deg, rgba(15,11,9,.34) 0%, rgba(15,11,9,.66) 34%, rgba(15,11,9,.92) 60%, rgba(15,11,9,.97) 84%, __INK__ 100%);
 }
-.hero-in{position:relative; z-index:2; width:100%; padding:34px 0 104px; text-shadow:0 1px 12px rgba(0,0,0,.35)}
+.hero-in{position:relative; z-index:2; width:100%; padding:34px var(--pad) 104px; text-shadow:0 1px 12px rgba(0,0,0,.35)}
 .kicker{
   display:inline-flex; align-items:center; gap:7px; font-size:12px; font-weight:700;
   color:var(--amber); background:rgba(232,163,61,.12); border:1px solid rgba(232,163,61,.35);
