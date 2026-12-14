@@ -278,5 +278,145 @@
   "pal": 5809,
   "phone": "",
   "social": ""
+ },
+ {
+  "slug": "mohamed-ahmed-restaurant",
+  "brand": "محمد أحمد",
+  "area": "البحري، الإسكندرية",
+  "cl": "أسماك",
+  "cats": [
+   "seafood",
+   "oriental",
+   "sides"
+  ],
+  "pal": 88945,
+  "phone": "201111479471",
+  "social": ""
+ },
+ {
+  "slug": "puka-restaurant-cafe",
+  "brand": "PUKA Restaurant & Cafe",
+  "area": "الرمل، الإسكندرية",
+  "cl": "مطعم وكافيه",
+  "cats": [
+   "coffee_hot",
+   "coffee_cold",
+   "desserts"
+  ],
+  "pal": 2354,
+  "phone": "201115030503",
+  "social": ""
+ },
+ {
+  "slug": "ma-sera-restaurant",
+  "brand": "Ma Sera Restaurant",
+  "area": "شارع فؤاد، الإسكندرية",
+  "cl": "مطعم",
+  "cats": [
+   "oriental",
+   "grills",
+   "sides"
+  ],
+  "pal": 52927,
+  "phone": "201505122336",
+  "social": ""
+ },
+ {
+  "slug": "kebab-ozy-alex",
+  "brand": "كباب اوزى",
+  "area": "سموحة، الإسكندرية",
+  "cl": "مشويات",
+  "cats": [
+   "grills",
+   "oriental",
+   "sides"
+  ],
+  "pal": 82712,
+  "phone": "201212766661",
+  "social": ""
+ },
+ {
+  "slug": "aura-cafe-restaurant",
+  "brand": "Aura Cafe & Restaurant",
+  "area": "طنطا",
+  "cl": "كافيه ومطعم",
+  "cats": [
+   "coffee_hot",
+   "coffee_cold",
+   "desserts"
+  ],
+  "pal": 20831,
+  "phone": "201067702901",
+  "social": ""
+ },
+ {
+  "slug": "el-watanya-restaurant",
+  "brand": "مطعم الوطنية",
+  "area": "طنطا",
+  "cl": "مطعم",
+  "cats": [
+   "oriental",
+   "grills",
+   "sides"
+  ],
+  "pal": 52501,
+  "phone": "201003014102",
+  "social": ""
+ },
+ {
+  "slug": "old-street-cafe-and-restaurant",
+  "brand": "أولد ستريت كافيه",
+  "area": "أبو قير، الإسكندرية",
+  "cl": "كافيه",
+  "cats": [
+   "coffee_hot",
+   "coffee_cold",
+   "desserts"
+  ],
+  "pal": 7052,
+  "phone": "2034806594",
+  "social": ""
+ },
+ {
+  "slug": "sidra-by-the-citadel",
+  "brand": "Sidra By The Citadel",
+  "area": "الإسكندرية",
+  "cl": "مطعم",
+  "cats": [
+   "oriental",
+   "grills",
+   "sides"
+  ],
+  "pal": 60593,
+  "phone": "201200010246",
+  "social": ""
+ },
+ {
+  "slug": "samak-bahr-alex",
+  "brand": "سمك بحر",
+  "area": "سابا باشا، الإسكندرية",
+  "cl": "أسماك",
+  "cats": [
+   "seafood",
+   "oriental",
+   "sides"
+  ],
+  "pal": 18082,
+  "phone": "201103208277",
+  "social": ""
+ },
+ {
+  "slug": "arous-elbahr",
+  "brand": "مطعم أسماك عروس البحر",
+  "area": "الإسكندرية",
+  "cl": "أسماك",
+  "cats": [
+   "seafood",
+   "oriental",
+   "sides"
+  ],
+  "pal": 22807,
+  "phone": "201000077080",
+  "social": ""
  }
 ]
