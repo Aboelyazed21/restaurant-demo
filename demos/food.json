@@ -418,5 +418,117 @@
   "pal": 22807,
   "phone": "201000077080",
   "social": ""
+ },
+ {
+  "slug": "mashwyat-alam-tanta",
+  "brand": "مشويات علام",
+  "area": "شارع سعيد، طنطا",
+  "cl": "مشويات",
+  "cats": [
+   "grills",
+   "oriental",
+   "sides"
+  ],
+  "pal": 17688,
+  "phone": "201210069414",
+  "social": ""
+ },
+ {
+  "slug": "faskhany-el-mutawakel-tanta",
+  "brand": "فسخاني المتوكل على الله",
+  "area": "طنطا",
+  "cl": "فسيخ وأسماك",
+  "cats": [
+   "seafood",
+   "oriental",
+   "sides"
+  ],
+  "pal": 67323,
+  "phone": "201005220050",
+  "social": ""
+ },
+ {
+  "slug": "elsheikhgamal-eg",
+  "brand": "مطعم الشيخ جمال",
+  "area": "طنطا",
+  "cl": "مطعم",
+  "cats": [
+   "oriental",
+   "grills",
+   "sides"
+  ],
+  "pal": 27819,
+  "phone": "201288344300",
+  "social": ""
+ },
+ {
+  "slug": "matam-maged-tanta",
+  "brand": "مطعم ماجد",
+  "area": "طنطا",
+  "cl": "مطعم",
+  "cats": [
+   "oriental",
+   "grills",
+   "sides"
+  ],
+  "pal": 97971,
+  "phone": "201222890631",
+  "social": ""
+ },
+ {
+  "slug": "bait-elasmak-tanta",
+  "brand": "بيت الأسماك",
+  "area": "طنطا",
+  "cl": "أسماك",
+  "cats": [
+   "seafood",
+   "oriental",
+   "sides"
+  ],
+  "pal": 73823,
+  "phone": "201035600618",
+  "social": ""
+ },
+ {
+  "slug": "si-el-sayed-tanta",
+  "brand": "سي السيد",
+  "area": "طنطا",
+  "cl": "مطعم",
+  "cats": [
+   "oriental",
+   "grills",
+   "sides"
+  ],
+  "pal": 2202,
+  "phone": "201070992115",
+  "social": ""
+ },
+ {
+  "slug": "olivium-lebanese-restaurant",
+  "brand": "أوليفيم Olivium",
+  "area": "طنطا",
+  "cl": "مطعم لبناني",
+  "cats": [
+   "oriental",
+   "grills",
+   "sides"
+  ],
+  "pal": 50567,
+  "phone": "201154024000",
+  "social": ""
+ },
+ {
+  "slug": "bab-elbahr",
+  "brand": "باب البحر",
+  "area": "طنطا",
+  "cl": "أسماك",
+  "cats": [
+   "seafood",
+   "oriental",
+   "sides"
+  ],
+  "pal": 51523,
+  "phone": "201070093901",
+  "social": ""
  }
 ]
