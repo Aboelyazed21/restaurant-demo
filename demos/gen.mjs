@@ -628,10 +628,21 @@ function build(r, idx) {
   const photos = (r.photos && r.photos.length) ? r.photos.slice(0, 6) : pickPhotos(r.cats, idx);
   const hero = photos[0];
   const waText = `أهلاً، عايز أطلب من ${r.brand}`;
-  const hasPhone = /^20\d{10}$/.test(String(r.phone || "").trim());
-  const wa = hasPhone ? `https://wa.me/${r.phone}?text=${encodeURIComponent(waText)}` : "";
-  const tel = hasPhone ? `tel:+${r.phone}` : "";
-  const phoneDisp = hasPhone ? r.phone.replace(/^20/, "0").replace(/(\d{4})(\d{3})(\d{4})/, "$1 $2 $3") : "";
+  // 20 + 1 + 9 digits is a mobile (WhatsApp can reach it); a shorter 20 + area code
+  // number is a landline: show it and let people call, but never point WhatsApp at it.
+  const rawPhone = String(r.phone || "").trim();
+  const isMobile = /^201\d{9}$/.test(rawPhone);
+  const isLandline = /^20[2-9]\d{7,8}$/.test(rawPhone);
+  const hasPhone = isMobile || isLandline;
+  const canWa = isMobile && r.wa !== false;
+  const wa = canWa ? `https://wa.me/${rawPhone}?text=${encodeURIComponent(waText)}` : "";
+  const tel = hasPhone ? `tel:+${rawPhone}` : "";
+  const phoneLocal = hasPhone ? rawPhone.replace(/^20/, "0") : "";
+  const phoneDisp = isMobile
+    ? phoneLocal.replace(/(\d{4})(\d{3})(\d{4})/, "$1 $2 $3")
+    : isLandline ? (phoneLocal.length === 10
+        ? phoneLocal.replace(/^(0\d\d)(\d+)$/, "$1 $2")
+        : phoneLocal.replace(/^(0\d)(\d+)$/, "$1 $2")) : "";
 
   const tabs = r.cats.map((c, i) =>
     `<button class="tab" role="tab" id="tab-${i}" aria-controls="panel-${i}" aria-selected="${i === 0}">${CATS[c].name}</button>`).join("\n        ");
@@ -673,7 +684,7 @@ function build(r, idx) {
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>${r.brand} | ${r.cl} في ${area}</title>
-<meta name="description" content="${r.brand} — ${fam.tagline(area)}${hasPhone ? " اطلب على واتساب في دقيقة." : ""}">
+<meta name="description" content="${r.brand} — ${fam.tagline(area)}${canWa ? " اطلب على واتساب في دقيقة." : ""}">
 <meta name="theme-color" content="${pal.ink}">
 <meta property="og:type" content="restaurant">
 <meta property="og:title" content="${r.brand} | ${r.cl}">
@@ -707,8 +718,11 @@ function build(r, idx) {
       <h1 class="${r.brand.length > 15 ? "xl" : r.brand.length > 11 ? "lg" : ""}${isLatin ? " lat" : ""}"${isLatin ? ' dir="ltr"' : ""}>${r.brand}</h1>
       <p class="tag">${fam.tagline(area)}</p>
       <div class="hero-cta">
-        ${hasPhone ? `<a class="btn btn-wa" href="${wa}" target="_blank" rel="noopener">${ICON.WA} اطلب على واتساب</a>
-        <a class="btn btn-ghost" href="#menu">شوف المنيو</a>` : `<a class="btn btn-wa" href="#menu">شوف المنيو</a>`}
+        ${canWa ? `<a class="btn btn-wa" href="${wa}" target="_blank" rel="noopener">${ICON.WA} اطلب على واتساب</a>
+        <a class="btn btn-ghost" href="#menu">شوف المنيو</a>`
+        : hasPhone ? `<a class="btn btn-wa" href="${tel}">${ICON.PHONE} اتصل بينا</a>
+        <a class="btn btn-ghost" href="#menu">شوف المنيو</a>`
+        : `<a class="btn btn-wa" href="#menu">شوف المنيو</a>`}
       </div>
       <div class="hero-facts">
         ${facts}
@@ -770,7 +784,7 @@ ${gallery}
       <div class="loc">
         <div class="loc-card">
           <div class="loc-line">${ICON.PIN}<div><b>${r.brand}</b><span>${area}</span></div></div>
-          ${hasPhone ? `<div class="loc-line">${ICON.PHONE}<div><b dir="ltr">${phoneDisp}</b><span>للحجز والطلب — واتساب متاح</span></div></div>` : ""}
+          ${hasPhone ? `<div class="loc-line">${ICON.PHONE}<div><b dir="ltr">${phoneDisp}</b><span>${canWa ? "للحجز والطلب — واتساب متاح" : "للحجز والطلب — اتصال"}</span></div></div>` : ""}
           <div class="loc-actions">
             <a class="btn btn-dark" href="https://maps.google.com/?q=${encodeURIComponent(r.brand + " " + area)}" target="_blank" rel="noopener">الاتجاهات على الخريطة</a>
             ${hasPhone ? `<a class="btn btn-outline" href="${tel}">اتصل بينا</a>` : ""}
@@ -786,7 +800,7 @@ ${gallery}
     <div class="foot-brand">${ICON.FLAME} ${r.brand}</div>
     <div class="socials">
       ${social}
-      ${hasPhone ? `<a href="${wa}" target="_blank" rel="noopener" aria-label="واتساب">${ICON.WA}</a>` : ""}
+      ${canWa ? `<a href="${wa}" target="_blank" rel="noopener" aria-label="واتساب">${ICON.WA}</a>` : ""}
     </div>
     <div class="foot-note">
       ${area}${hasPhone ? " · " + phoneDisp : ""}<br>
@@ -795,7 +809,8 @@ ${gallery}
   </div>
 </footer>
 
-${hasPhone ? `<a class="fab" id="wa" href="${wa}" target="_blank" rel="noopener" aria-label="اطلب على واتساب">${ICON.WA} اطلب على واتساب</a>` : ""}
+${canWa ? `<a class="fab" id="wa" href="${wa}" target="_blank" rel="noopener" aria-label="اطلب على واتساب">${ICON.WA} اطلب على واتساب</a>`
+: hasPhone ? `<a class="fab" id="wa" href="${tel}" aria-label="اتصل بينا" style="background:var(--ink);color:var(--amber)">${ICON.PHONE} اتصل بينا</a>` : ""}
 
 <script>
 (function(){
