@@ -530,5 +530,33 @@
   "pal": 51523,
   "phone": "201070093901",
   "social": ""
+ },
+ {
+  "slug": "amwag-restaurant",
+  "brand": "مطعم أمواج Amwag",
+  "area": "الزقازيق",
+  "cl": "مطعم",
+  "cats": [
+   "oriental",
+   "grills",
+   "sides"
+  ],
+  "pal": 60684,
+  "phone": "201279738059",
+  "social": ""
+ },
+ {
+  "slug": "maxim-restaurant-and-cafe",
+  "brand": "Maxim Restaurant and Cafe",
+  "area": "الزقازيق",
+  "cl": "مطعم وكافيه",
+  "cats": [
+   "coffee_hot",
+   "coffee_cold",
+   "desserts"
+  ],
+  "pal": 68328,
+  "phone": "20552353070",
+  "social": ""
  }
 ]
