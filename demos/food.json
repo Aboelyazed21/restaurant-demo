@@ -558,5 +558,20 @@
   "pal": 68328,
   "phone": "20552353070",
   "social": ""
+ },
+ {
+  "slug": "kaboria-mansoura",
+  "brand": "Kaboria Restaurant كابوريا",
+  "area": "المنصورة",
+  "cl": "أسماك",
+  "phone": "201014884646",
+  "cats": [
+   "seafood",
+   "oriental",
+   "sides"
+  ],
+  "pal": 2,
+  "social": "",
+  "placeholders": true
  }
 ]
