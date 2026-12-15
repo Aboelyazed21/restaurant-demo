@@ -624,6 +624,8 @@ function build(r, idx) {
   const fam = FAM[FAMILY_OF[r.cats[0]]];
   const pal = PALETTES[r.pal % PALETTES.length];
   const area = r.area;
+  const placeholders = r.placeholders === true;
+  const tagline = placeholders ? `نموذج تجريبي لموقع ${r.brand} في ${area}` : fam.tagline(area);
   const isLatin = /[A-Za-z]/.test(r.brand) && !/[\u0600-\u06FF]/.test(r.brand);
   const photos = (r.photos && r.photos.length) ? r.photos.slice(0, 6) : pickPhotos(r.cats, idx);
   const hero = photos[0];
@@ -684,11 +686,11 @@ function build(r, idx) {
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>${r.brand} | ${r.cl} في ${area}</title>
-<meta name="description" content="${r.brand} — ${fam.tagline(area)}${canWa ? " اطلب على واتساب في دقيقة." : ""}">
+<meta name="description" content="${r.brand} — ${tagline}${canWa ? " اطلب على واتساب في دقيقة." : ""}">
 <meta name="theme-color" content="${pal.ink}">
 <meta property="og:type" content="restaurant">
 <meta property="og:title" content="${r.brand} | ${r.cl}">
-<meta property="og:description" content="${fam.tagline(area)}">
+<meta property="og:description" content="${tagline}">
 <meta property="og:image" content="${img(hero, 1200)}">
 <link rel="icon" href="${FAVICON}">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -712,11 +714,11 @@ function build(r, idx) {
 
 <main id="top">
   <section class="hero">
-    <img class="bg" src="${heroImg(hero)}" alt="${CAPTIONS[r.cats[0]]} في ${r.brand}" width="800" height="1200" fetchpriority="high" decoding="async">
+    <img class="bg" src="${heroImg(hero)}" alt="${placeholders ? "صورة توضيحية" : `${CAPTIONS[r.cats[0]]} في ${r.brand}`}" width="800" height="1200" fetchpriority="high" decoding="async">
     <div class="wrap hero-in">
-      <span class="kicker"><span class="dot"></span> ${fam.kicker(area)}</span>
+      <span class="kicker"><span class="dot"></span> ${placeholders ? `${r.cl} · ${area}` : fam.kicker(area)}</span>
       <h1 class="${r.brand.length > 15 ? "xl" : r.brand.length > 11 ? "lg" : ""}${isLatin ? " lat" : ""}"${isLatin ? ' dir="ltr"' : ""}>${r.brand}</h1>
-      <p class="tag">${fam.tagline(area)}</p>
+      <p class="tag">${tagline}</p>
       <div class="hero-cta">
         ${canWa ? `<a class="btn btn-wa" href="${wa}" target="_blank" rel="noopener">${ICON.WA} اطلب على واتساب</a>
         <a class="btn btn-ghost" href="#menu">شوف المنيو</a>`
@@ -724,9 +726,9 @@ function build(r, idx) {
         <a class="btn btn-ghost" href="#menu">شوف المنيو</a>`
         : `<a class="btn btn-wa" href="#menu">شوف المنيو</a>`}
       </div>
-      <div class="hero-facts">
+      ${placeholders ? "" : `<div class="hero-facts">
         ${facts}
-      </div>
+      </div>`}
     </div>
   </section>
 
@@ -734,16 +736,16 @@ function build(r, idx) {
     <div class="wrap">
       <div class="sec-head">
         <div class="eyebrow">المنيو</div>
-        <h2>${fam.menuhead}</h2>
-        <p>${fam.menusub}</p>
+        <h2>${placeholders ? "المنيو والأسعار" : fam.menuhead}</h2>
+        <p>${placeholders ? "المنيو والأسعار لسه مش متاحة في النسخة التجريبية." : fam.menusub}</p>
       </div>
-      <div class="tabs" role="tablist" aria-label="أقسام المنيو">
+      ${placeholders ? "" : `<div class="tabs" role="tablist" aria-label="أقسام المنيو">
         ${tabs}
       </div>
 
 ${panels}
 
-      <p class="menu-note"><b>المنيو ده نموذج تجريبي</b> — الأصناف والأسعار معمولة كنموذج، وأول ما نستلم منيو ${r.brand} الحقيقي بنستبدله بالكامل.</p>
+      <p class="menu-note"><b>المنيو ده نموذج تجريبي</b> — الأصناف والأسعار معمولة كنموذج، وأول ما نستلم منيو ${r.brand} الحقيقي بنستبدله بالكامل.</p>`}
     </div>
   </section>
 
@@ -751,7 +753,7 @@ ${panels}
     <div class="wrap">
       <div class="sec-head">
         <div class="eyebrow">صور</div>
-        <h2>${fam.galhead}</h2>
+        <h2>${placeholders ? "صور توضيحية" : fam.galhead}</h2>
       </div>
       <div class="gallery">
 ${gallery}
@@ -764,14 +766,14 @@ ${gallery}
       <div>
         <div class="sec-head">
           <div class="eyebrow">مواعيد العمل</div>
-          <h2>${fam.hourshead}</h2>
+          <h2>${placeholders ? "المواعيد لسه مش متاحة" : fam.hourshead}</h2>
         </div>
-        <span class="status open" id="status"><span class="dot"></span> <span id="status-text">مفتوح دلوقتي</span></span>
+        ${placeholders ? "" : `<span class="status open" id="status"><span class="dot"></span> <span id="status-text">مفتوح دلوقتي</span></span>`}
       </div>
-      <div class="hours-card">
+      ${placeholders ? "" : `<div class="hours-card">
         ${hrows}
       </div>
-      <p class="hours-note"><b>المواعيد دي نموذج تجريبي</b> — أول ما توصلنا مواعيدكم الحقيقية بنحدّثها، وشارة «مفتوح دلوقتي» بتشتغل عليها.</p>
+      <p class="hours-note"><b>المواعيد دي نموذج تجريبي</b> — أول ما توصلنا مواعيدكم الحقيقية بنحدّثها، وشارة «مفتوح دلوقتي» بتشتغل عليها.</p>`}
     </div>
   </section>
 
@@ -779,7 +781,7 @@ ${gallery}
     <div class="wrap">
       <div class="sec-head">
         <div class="eyebrow">مكاننا</div>
-        <h2>${fam.loch}</h2>
+        <h2>${placeholders ? "المنطقة" : fam.loch}</h2>
       </div>
       <div class="loc">
         <div class="loc-card">
@@ -799,12 +801,12 @@ ${gallery}
   <div class="wrap foot-in">
     <div class="foot-brand">${ICON.FLAME} ${r.brand}</div>
     <div class="socials">
-      ${social}
+      ${placeholders && !r.social ? "" : social}
       ${canWa ? `<a href="${wa}" target="_blank" rel="noopener" aria-label="واتساب">${ICON.WA}</a>` : ""}
     </div>
     <div class="foot-note">
       ${area}${hasPhone ? " · " + phoneDisp : ""}<br>
-      صفحة تجريبية اتعملت مخصوص لـ ${r.brand} — المنيو والصور نماذج للتوضيح وبتتبدل بصور المطعم الحقيقية.
+      ${placeholders ? `صفحة تجريبية لـ ${r.brand}. الصور للتوضيح وليست صور المكان.` : `صفحة تجريبية اتعملت مخصوص لـ ${r.brand} — المنيو والصور نماذج للتوضيح وبتتبدل بصور المطعم الحقيقية.`}
     </div>
   </div>
 </footer>
@@ -834,7 +836,7 @@ ${canWa ? `<a class="fab" id="wa" href="${wa}" target="_blank" rel="noopener" ar
   };
   window.addEventListener('scroll', onScroll, {passive:true});
   onScroll();
-  var FROM = ${fam.openFrom}, TO = ${fam.openTo};
+  ${placeholders ? "" : `var FROM = ${fam.openFrom}, TO = ${fam.openTo};
   var now = new Date();
   var mins = now.getHours() * 60 + now.getMinutes();
   var open = FROM <= TO ? (mins >= FROM && mins < TO) : (mins >= FROM || mins < TO);
@@ -842,7 +844,7 @@ ${canWa ? `<a class="fab" id="wa" href="${wa}" target="_blank" rel="noopener" ar
   if (st && stx) {
     st.className = 'status ' + (open ? 'open' : 'closed');
     stx.textContent = open ? ${JSON.stringify(fam.openText)} : ${JSON.stringify(fam.closedText)};
-  }
+  }`}
 })();
 </script>
 <script>
