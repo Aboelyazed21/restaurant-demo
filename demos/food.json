@@ -573,5 +573,65 @@
   "pal": 2,
   "social": "",
   "placeholders": true
+ },
+ {
+  "slug": "waffle-tone-mansoura",
+  "brand": "Waffle Tone · وافل تون",
+  "area": "المنصورة",
+  "street": "شارع كلية الآداب",
+  "cl": "حلويات وكريب",
+  "phone": "201018106868",
+  "cats": [
+   "waffles",
+   "crepe",
+   "desserts"
+  ],
+  "pal": 4,
+  "social": "waffle__tone",
+  "photos": [
+   "31670575",
+   "20377562",
+   "39037870",
+   "8813992",
+   "29042371",
+   "30128890"
+  ],
+  "placeholders": true,
+  "sampleMenu": true,
+  "captions": [
+   "وافل",
+   "كريب",
+   "حلويات",
+   "وافل وحلويات",
+   "حلويات"
+  ]
+ },
+ {
+  "slug": "chicken-drb-elomda-ismailia",
+  "brand": "تشيكن درب العمدة",
+  "area": "الإسماعيلية",
+  "street": "شارع السلطان حسين، أمام شركة We",
+  "cl": "فراخ مشوية",
+  "phone": "201024249218",
+  "phone2": "201273888319",
+  "cats": [
+   "chicken",
+   "sides"
+  ],
+  "pal": 2,
+  "social": "chickendrbel3omda",
+  "photos": [
+   "18177339",
+   "31587901",
+   "37080253",
+   "17138059"
+  ],
+  "placeholders": true,
+  "sampleMenu": true,
+  "captions": [
+   "فراخ مشوية",
+   "من المشوى",
+   "من المشوى"
+  ]
  }
 ]
