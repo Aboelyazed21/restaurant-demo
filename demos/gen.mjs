@@ -84,6 +84,12 @@ const CATS = {
     ["براوني", "شوكولاتة ساخنة مع آيس كريم", 85, ""],
     ["تيراميسو", "قهوة ومسكربوني", 100, ""],
     ["كيك شوكولاتة", "قطعة كبيرة", 95, ""]] },
+  chicken: { name: "فراخ مشوية", items: [
+    ["فرخة مشوية كاملة", "متتبلة بنكهات مختلفة ومشوية على الفحم", 260, "الأكثر طلبًا"],
+    ["نص فرخة مشوية", "مع أرز أو عيش بلدي", 140, ""],
+    ["ربع فرخة", "مع أرز وصوص", 85, ""],
+    ["صدور مشوية", "صدور متبلة على الفحم", 120, ""],
+    ["أجنحة مشوية", "٦ قطع بنكهة حارة أو باربكيو", 95, ""]] },
   sushi: { name: "سوشي", items: [
     ["سلمون نيجيري", "٦ قطع سلمون طازة على أرز", 195, "الأكثر طلبًا"],
     ["كاليفورنيا رول", "٨ قطع كابوريا وأفوكادو", 180, ""],
@@ -174,7 +180,7 @@ const CAPTIONS = {
   pizza: "بيتزا من الفرن", pasta: "باستا", coffee_hot: "قهوة", coffee_cold: "قهوة باردة",
   desserts: "حلويات", waffles: "وافل وحلويات", icecream: "آيس كريم", bakery: "مخبوزات",
   juices: "مشروبات طازة", breakfast: "فطار", mexican: "تاكو", burrito: "بوريتو",
-  koshary: "كشري", crepe: "كريب", chinese: "أكل صيني", sushi: "سوشي",
+  koshary: "كشري", crepe: "كريب", chinese: "أكل صيني", sushi: "سوشي", chicken: "فراخ مشوية",
 };
 
 // ---------------------------------------------------------------- palettes
@@ -299,6 +305,16 @@ const FAM = {
     hours: [["السبت — الخميس", "١:٠٠ ظ — ٢:٠٠ ص"], ["الجمعة", "١:٠٠ ظ — ٢:٠٠ ص"], ["التوصيل", "لحد ١:٣٠ ص"]],
     openFrom: 780, openTo: 120, openText: "مفتوح دلوقتي", closedText: "مقفول — بنفتح ١ الظهر",
   },
+  chicken: {
+    tagline: (a) => `فراخ مشوية بنكهات وتتبيلات، من ${a} لحد باب البيت.`,
+    kicker: (a) => `${a} · فراخ مشوية`,
+    menuhead: "فراخ مشوية بنكهات وتتبيلات",
+    menusub: "الأسعار بالجنيه المصري. الفراخ بتتتبل وتتشوي على الفحم.",
+    galhead: "من المشوى", hourshead: "مفتوحين كل يوم", loch: "مكاننا",
+    facts: (a) => [["CLOCK", "مفتوح كل يوم"], ["STAR", "نكهات وتتبيلات"], ["TRUCK", `توصيل في ${a}`]],
+    hours: [["السبت — الخميس", "١٢:٠٠ ظ — ٢:٠٠ ص"], ["الجمعة", "١:٠٠ ظ — ٢:٠٠ ص"], ["التوصيل", "لحد ١:٣٠ ص"]],
+    openFrom: 720, openTo: 120, openText: "مفتوح دلوقتي", closedText: "مقفول — بنفتح ١٢ الظهر",
+  },
   sushi: {
     tagline: (a) => `سوشي ورولات بتتعمل طازة على الطلب في ${a}.`,
     kicker: (a) => `${a} · مطبخ ياباني`,
@@ -336,7 +352,7 @@ const FAMILY_OF = {
   burgers: "fastfood", fried: "fastfood", pizza: "pizza", pasta: "pizza", coffee_hot: "cafe",
   coffee_cold: "cafe", desserts: "sweets", waffles: "waffles", icecream: "sweets", bakery: "bakery",
   juices: "sweets", breakfast: "cafe", mexican: "mexican", burrito: "mexican",
-  koshary: "fastfood", crepe: "crepe", chinese: "chinese", sushi: "sushi",
+  koshary: "fastfood", crepe: "crepe", chinese: "chinese", sushi: "sushi", chicken: "chicken",
 };
 
 // ---------------------------------------------------------------- template
@@ -467,6 +483,7 @@ section{padding:52px 0}
   flex:none; font-weight:900; font-size:16.5px; color:var(--ink); white-space:nowrap;
   font-variant-numeric:tabular-nums; align-self:start;
 }
+.price.na{color:#b9aa98; font-weight:400}
 .price small{font-size:11px; font-weight:400; color:var(--muted); margin-inline-start:3px}
 .menu-note{
   margin-top:16px; font-size:12.5px; color:var(--muted); background:__NOTEBG__;
@@ -514,6 +531,7 @@ section{padding:52px 0}
   display:grid; gap:14px;
 }
 .loc-line{display:flex; gap:11px; align-items:flex-start; font-size:14px}
+a.loc-line{text-decoration:none; color:inherit}
 .loc-line svg{width:19px; height:19px; color:var(--red); flex:none; margin-top:3px}
 .loc-line b{display:block; font-size:14.5px}
 .loc-line span{color:var(--muted); font-size:13px}
@@ -625,6 +643,10 @@ function build(r, idx) {
   const pal = PALETTES[r.pal % PALETTES.length];
   const area = r.area;
   const placeholders = r.placeholders === true;
+  // sampleMenu: a placeholder page that still shows the category's example dishes,
+  // with no prices and an explicit note that they are examples, not the real menu.
+  const sampleMenu = r.sampleMenu === true;
+  const place = r.street ? `${area} · ${r.street}` : area;
   const tagline = placeholders ? `نموذج تجريبي لموقع ${r.brand} في ${area}` : fam.tagline(area);
   const isLatin = /[A-Za-z]/.test(r.brand) && !/[\u0600-\u06FF]/.test(r.brand);
   const photos = (r.photos && r.photos.length) ? r.photos.slice(0, 6) : pickPhotos(r.cats, idx);
@@ -646,11 +668,18 @@ function build(r, idx) {
         ? phoneLocal.replace(/^(0\d\d)(\d+)$/, "$1 $2")
         : phoneLocal.replace(/^(0\d)(\d+)$/, "$1 $2")) : "";
 
+  const rawPhone2 = String(r.phone2 || "").trim();
+  const phone2Ok = /^201\d{9}$/.test(rawPhone2) || /^20[2-9]\d{7,8}$/.test(rawPhone2);
+  const phone2Disp = phone2Ok
+    ? rawPhone2.replace(/^20/, "0").replace(/^(0\d{4})(\d{3})(\d{4})$/, "$1 $2 $3")
+    : "";
+
   const tabs = r.cats.map((c, i) =>
     `<button class="tab" role="tab" id="tab-${i}" aria-controls="panel-${i}" aria-selected="${i === 0}">${CATS[c].name}</button>`).join("\n        ");
 
   const panels = r.cats.map((c, i) => {
     const items = CATS[c].items.map((it) => {
+      if (sampleMenu) return `          <li class="item"><div class="item-main"><h3>${it[0]}<span class="dots"></span></h3></div><div class="price na">—</div></li>`;
       const badge = it[3] ? ` <span class="badge">${it[3]}</span>` : "";
       return `          <li class="item"><div class="item-main"><h3>${it[0]}${badge}<span class="dots"></span></h3><p>${it[1]}</p></div><div class="price">${ar(it[2])}<small>ج.م</small></div></li>`;
     }).join("\n");
@@ -658,7 +687,9 @@ function build(r, idx) {
   }).join("\n\n");
 
   const gallery = photos.slice(1, 6).map((id, i) => {
-    const cap = CAPTIONS[r.cats[Math.min(i, r.cats.length - 1)]] || "من المطعم";
+    // r.captions (optional) lines up with r.photos, so a gallery shot can be
+    // labelled by what it actually shows instead of by menu tab order.
+    const cap = (r.captions && r.captions[i + 1]) || CAPTIONS[r.cats[Math.min(i, r.cats.length - 1)]] || "من المطعم";
     return `        <figure class="shot"><img src="${img(id)}" alt="${cap}" loading="lazy" width="800" height="600"><figcaption>${cap}</figcaption></figure>`;
   }).join("\n");
 
@@ -736,16 +767,16 @@ function build(r, idx) {
     <div class="wrap">
       <div class="sec-head">
         <div class="eyebrow">المنيو</div>
-        <h2>${placeholders ? "المنيو والأسعار" : fam.menuhead}</h2>
-        <p>${placeholders ? "المنيو والأسعار لسه مش متاحة في النسخة التجريبية." : fam.menusub}</p>
+        <h2>${placeholders ? (sampleMenu ? "المنيو" : "المنيو والأسعار") : fam.menuhead}</h2>
+        <p>${placeholders ? (sampleMenu ? "دي أصناف الفئة بشكل مبدئي، مش منيو المحل. المنيو والأسعار الحقيقية لسه مش معانا." : "المنيو والأسعار لسه مش متاحة في النسخة التجريبية.") : fam.menusub}</p>
       </div>
-      ${placeholders ? "" : `<div class="tabs" role="tablist" aria-label="أقسام المنيو">
+      ${placeholders && !sampleMenu ? "" : `<div class="tabs" role="tablist" aria-label="أقسام المنيو">
         ${tabs}
       </div>
 
 ${panels}
 
-      <p class="menu-note"><b>المنيو ده نموذج تجريبي</b> — الأصناف والأسعار معمولة كنموذج، وأول ما نستلم منيو ${r.brand} الحقيقي بنستبدله بالكامل.</p>`}
+      <p class="menu-note">${sampleMenu ? `<b>الأصناف دي أمثلة</b> — مش منيو ${r.brand} الحقيقي، وبدون أسعار. أول ما نوصلنا المنيو والأسعار بنحطها هنا بالكامل.` : `<b>المنيو ده نموذج تجريبي</b> — الأصناف والأسعار معمولة كنموذج، وأول ما نستلم منيو ${r.brand} الحقيقي بنستبدله بالكامل.`}</p>`}
     </div>
   </section>
 
@@ -766,11 +797,15 @@ ${gallery}
       <div>
         <div class="sec-head">
           <div class="eyebrow">مواعيد العمل</div>
-          <h2>${placeholders ? "المواعيد لسه مش متاحة" : fam.hourshead}</h2>
+          <h2>${placeholders ? (sampleMenu ? "مواعيد العمل" : "المواعيد لسه مش متاحة") : fam.hourshead}</h2>
         </div>
         ${placeholders ? "" : `<span class="status open" id="status"><span class="dot"></span> <span id="status-text">مفتوح دلوقتي</span></span>`}
       </div>
-      ${placeholders ? "" : `<div class="hours-card">
+      ${placeholders ? (sampleMenu ? `<div class="hours-card">
+        <div class="hrow"><b>السبت — الخميس</b><span>لسه مش متأكدين</span></div>
+        <div class="hrow"><b>الجمعة</b><span>لسه مش متأكدين</span></div>
+      </div>
+      <p class="hours-note"><b>المواعيد مش متأكدة</b> — أول ما توصلنا مواعيد ${r.brand} الحقيقية بنحطها هنا.</p>` : "") : `<div class="hours-card">
         ${hrows}
       </div>
       <p class="hours-note"><b>المواعيد دي نموذج تجريبي</b> — أول ما توصلنا مواعيدكم الحقيقية بنحدّثها، وشارة «مفتوح دلوقتي» بتشتغل عليها.</p>`}
@@ -785,8 +820,10 @@ ${gallery}
       </div>
       <div class="loc">
         <div class="loc-card">
-          <div class="loc-line">${ICON.PIN}<div><b>${r.brand}</b><span>${area}</span></div></div>
+          <div class="loc-line">${ICON.PIN}<div><b>${r.brand}</b><span>${place}</span></div></div>
           ${hasPhone ? `<div class="loc-line">${ICON.PHONE}<div><b dir="ltr">${phoneDisp}</b><span>${canWa ? "للحجز والطلب — واتساب متاح" : "للحجز والطلب — اتصال"}</span></div></div>` : ""}
+          ${phone2Disp ? `<a class="loc-line" href="tel:+${rawPhone2}">${ICON.PHONE}<div><b dir="ltr">${phone2Disp}</b><span>رقم تاني — اتصال</span></div></a>` : ""}
+          ${r.social ? `<a class="loc-line" href="https://www.instagram.com/${r.social}" target="_blank" rel="noopener">${ICON.IG}<div><b dir="ltr">@${r.social}</b><span>إنستجرام</span></div></a>` : ""}
           <div class="loc-actions">
             <a class="btn btn-dark" href="https://maps.google.com/?q=${encodeURIComponent(r.brand + " " + area)}" target="_blank" rel="noopener">الاتجاهات على الخريطة</a>
             ${hasPhone ? `<a class="btn btn-outline" href="${tel}">اتصل بينا</a>` : ""}
@@ -805,7 +842,7 @@ ${gallery}
       ${canWa ? `<a href="${wa}" target="_blank" rel="noopener" aria-label="واتساب">${ICON.WA}</a>` : ""}
     </div>
     <div class="foot-note">
-      ${area}${hasPhone ? " · " + phoneDisp : ""}<br>
+      ${place}${hasPhone ? " · " + phoneDisp : ""}<br>
       ${placeholders ? `صفحة تجريبية لـ ${r.brand}. الصور للتوضيح وليست صور المكان.` : `صفحة تجريبية اتعملت مخصوص لـ ${r.brand} — المنيو والصور نماذج للتوضيح وبتتبدل بصور المطعم الحقيقية.`}
     </div>
   </div>
