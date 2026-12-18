@@ -90,6 +90,18 @@ const CATS = {
     ["ربع فرخة", "مع أرز وصوص", 85, ""],
     ["صدور مشوية", "صدور متبلة على الفحم", 120, ""],
     ["أجنحة مشوية", "٦ قطع بنكهة حارة أو باربكيو", 95, ""]] },
+  falafel: { name: "فلافل وفول", items: [
+    ["ساندوتش فلافل", "فلافل طازة مع طحينة وسلطة", 15, "الأكثر طلبًا"],
+    ["طبق فلافل", "٦ قطع مع طحينة وسلطة خضرا", 40, ""],
+    ["فول مدمس", "طبق فول بالزيت والليمون", 30, ""],
+    ["طعمية محشية", "٣ قطع محشية بالجبنة", 35, ""],
+    ["فطار كامل", "فول وفلافل وبيض وسلطة", 75, ""]] },
+  steak: { name: "شرائح لحم", items: [
+    ["ريب آي", "شريحة لحم مشوية على الفحم مع صوص", 420, "الأكثر طلبًا"],
+    ["تي بون", "شريحة كبيرة مع بطاطس مشوية", 520, ""],
+    ["فيليه ستيك", "شريحة طرية مع صوص مشروم", 380, ""],
+    ["ستيك ساندويتش", "لحم مشوي مع جبنة وبصل مكرمل", 190, ""],
+    ["برجر لحم", "لحمة مفرومة طازة مع جبنة وصوص", 160, ""]] },
   sushi: { name: "سوشي", items: [
     ["سلمون نيجيري", "٦ قطع سلمون طازة على أرز", 195, "الأكثر طلبًا"],
     ["كاليفورنيا رول", "٨ قطع كابوريا وأفوكادو", 180, ""],
@@ -181,6 +193,7 @@ const CAPTIONS = {
   desserts: "حلويات", waffles: "وافل وحلويات", icecream: "آيس كريم", bakery: "مخبوزات",
   juices: "مشروبات طازة", breakfast: "فطار", mexican: "تاكو", burrito: "بوريتو",
   koshary: "كشري", crepe: "كريب", chinese: "أكل صيني", sushi: "سوشي", chicken: "فراخ مشوية",
+  falafel: "فلافل", steak: "شرائح لحم",
 };
 
 // ---------------------------------------------------------------- palettes
@@ -315,6 +328,26 @@ const FAM = {
     hours: [["السبت — الخميس", "١٢:٠٠ ظ — ٢:٠٠ ص"], ["الجمعة", "١:٠٠ ظ — ٢:٠٠ ص"], ["التوصيل", "لحد ١:٣٠ ص"]],
     openFrom: 720, openTo: 120, openText: "مفتوح دلوقتي", closedText: "مقفول — بنفتح ١٢ الظهر",
   },
+  falafel: {
+    tagline: (a) => `فلافل وفول طازة، من ${a} لحد باب البيت.`,
+    kicker: (a) => `${a} · فلافل وفول`,
+    menuhead: "فلافل وفول",
+    menusub: "الأسعار بالجنيه المصري. الفلافل بتتعمل على الطلب.",
+    galhead: "من المحل", hourshead: "بنفتح بدري", loch: "مكاننا",
+    facts: (a) => [["CLOCK", "من ٦ الصبح"], ["STAR", "فلافل طازة"], ["TRUCK", `توصيل في ${a}`]],
+    hours: [["السبت — الخميس", "٦:٠٠ ص — ١٢:٠٠ ص"], ["الجمعة", "٦:٠٠ ص — ١:٠٠ ص"], ["التوصيل", "لحد ١١:٣٠ م"]],
+    openFrom: 360, openTo: 0, openText: "مفتوح دلوقتي", closedText: "مقفول — بنفتح ٦ الصبح",
+  },
+  steak: {
+    tagline: (a) => `شرائح لحم مشوية على الأصول، في ${a}.`,
+    kicker: (a) => `${a} · شرائح لحم`,
+    menuhead: "شرائح اللحم",
+    menusub: "الأسعار بالجنيه المصري. اللحم بيتشوي على الطلب.",
+    galhead: "من المشوى", hourshead: "مفتوحين كل يوم", loch: "مكاننا",
+    facts: (a) => [["CLOCK", "مفتوح كل يوم"], ["STAR", "لحم بيتشوي على الطلب"], ["TRUCK", `توصيل في ${a}`]],
+    hours: [["السبت — الخميس", "١:٠٠ ظ — ١:٠٠ ص"], ["الجمعة", "١:٠٠ ظ — ٢:٠٠ ص"], ["التوصيل", "لحد ١٢:٣٠ ص"]],
+    openFrom: 780, openTo: 60, openText: "مفتوح دلوقتي", closedText: "مقفول — بنفتح ١ الظهر",
+  },
   sushi: {
     tagline: (a) => `سوشي ورولات بتتعمل طازة على الطلب في ${a}.`,
     kicker: (a) => `${a} · مطبخ ياباني`,
@@ -353,6 +386,7 @@ const FAMILY_OF = {
   coffee_cold: "cafe", desserts: "sweets", waffles: "waffles", icecream: "sweets", bakery: "bakery",
   juices: "sweets", breakfast: "cafe", mexican: "mexican", burrito: "mexican",
   koshary: "fastfood", crepe: "crepe", chinese: "chinese", sushi: "sushi", chicken: "chicken",
+  falafel: "falafel", steak: "steak",
 };
 
 // ---------------------------------------------------------------- template
@@ -625,6 +659,8 @@ const NEWP = {
   crepe: ["12392915","19119979","39037870"],
   chinese: ["39999747","11905679","18500865","5531093","31637793","36388454","19141541"],
   sushi: ["36292349","4193752","11064614"],
+  falafel: ["31064269","37941279","14774690"],
+  steak: ["37080253","31587901","17138059"],
 };
 for (const k in NEWP) PHOTOS[k] = Array.from(new Set([...NEWP[k], ...(PHOTOS[k] || [])]));
 
@@ -638,8 +674,11 @@ function pickPhotos(cats, seed) {
   return out.slice(0, 6);
 }
 
+const esc = (t) => String(t).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+
 function build(r, idx) {
   const fam = FAM[FAMILY_OF[r.cats[0]]];
+  const B = esc(r.brand);
   const pal = PALETTES[r.pal % PALETTES.length];
   const area = r.area;
   const placeholders = r.placeholders === true;
@@ -647,11 +686,13 @@ function build(r, idx) {
   // with no prices and an explicit note that they are examples, not the real menu.
   const sampleMenu = r.sampleMenu === true;
   const place = r.street ? `${area} · ${r.street}` : area;
-  const tagline = placeholders ? `نموذج تجريبي لموقع ${r.brand} في ${area}` : fam.tagline(area);
+  // Real hours for this business when its listing gave them: [["كل يوم", "١٢:٠٠ ظ — ٢:٠٠ ص"], ...]
+  const realHours = Array.isArray(r.hours) && r.hours.length ? r.hours : null;
+  const tagline = placeholders ? `نموذج تجريبي لموقع ${B} في ${area}` : fam.tagline(area);
   const isLatin = /[A-Za-z]/.test(r.brand) && !/[\u0600-\u06FF]/.test(r.brand);
   const photos = (r.photos && r.photos.length) ? r.photos.slice(0, 6) : pickPhotos(r.cats, idx);
   const hero = photos[0];
-  const waText = `أهلاً، عايز أطلب من ${r.brand}`;
+  const waText = `أهلاً، عايز أطلب من ${B}`;
   // 20 + 1 + 9 digits is a mobile (WhatsApp can reach it); a shorter 20 + area code
   // number is a landline: show it and let people call, but never point WhatsApp at it.
   const rawPhone = String(r.phone || "").trim();
@@ -716,11 +757,11 @@ function build(r, idx) {
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>${r.brand} | ${r.cl} في ${area}</title>
-<meta name="description" content="${r.brand} — ${tagline}${canWa ? " اطلب على واتساب في دقيقة." : ""}">
+<title>${B} | ${r.cl} في ${area}</title>
+<meta name="description" content="${B} — ${tagline}${canWa ? " اطلب على واتساب في دقيقة." : ""}">
 <meta name="theme-color" content="${pal.ink}">
 <meta property="og:type" content="restaurant">
-<meta property="og:title" content="${r.brand} | ${r.cl}">
+<meta property="og:title" content="${B} | ${r.cl}">
 <meta property="og:description" content="${tagline}">
 <meta property="og:image" content="${img(hero, 1200)}">
 <link rel="icon" href="${FAVICON}">
@@ -735,9 +776,9 @@ function build(r, idx) {
 
 <header class="topbar" id="topbar">
   <div class="wrap topbar-in">
-    <a class="brand" href="#top" aria-label="${r.brand} - الرئيسية">
+    <a class="brand" href="#top" aria-label="${B} - الرئيسية">
       ${ICON.FLAME}
-      <span><b>${r.brand}</b><small>${r.cl}</small></span>
+      <span><b>${B}</b><small>${r.cl}</small></span>
     </a>
     ${hasPhone ? `<a class="call-btn" href="${tel}" aria-label="اتصل بالمطعم">${ICON.PHONE} اتصل</a>` : ""}
   </div>
@@ -745,10 +786,10 @@ function build(r, idx) {
 
 <main id="top">
   <section class="hero">
-    <img class="bg" src="${heroImg(hero)}" alt="${placeholders ? "صورة توضيحية" : `${CAPTIONS[r.cats[0]]} في ${r.brand}`}" width="800" height="1200" fetchpriority="high" decoding="async">
+    <img class="bg" src="${heroImg(hero)}" alt="${placeholders ? "صورة توضيحية" : `${CAPTIONS[r.cats[0]]} في ${B}`}" width="800" height="1200" fetchpriority="high" decoding="async">
     <div class="wrap hero-in">
       <span class="kicker"><span class="dot"></span> ${placeholders ? `${r.cl} · ${area}` : fam.kicker(area)}</span>
-      <h1 class="${r.brand.length > 15 ? "xl" : r.brand.length > 11 ? "lg" : ""}${isLatin ? " lat" : ""}"${isLatin ? ' dir="ltr"' : ""}>${r.brand}</h1>
+      <h1 class="${r.brand.length > 15 ? "xl" : r.brand.length > 11 ? "lg" : ""}${isLatin ? " lat" : ""}"${isLatin ? ' dir="ltr"' : ""}>${B}</h1>
       <p class="tag">${tagline}</p>
       <div class="hero-cta">
         ${canWa ? `<a class="btn btn-wa" href="${wa}" target="_blank" rel="noopener">${ICON.WA} اطلب على واتساب</a>
@@ -776,7 +817,7 @@ function build(r, idx) {
 
 ${panels}
 
-      <p class="menu-note">${sampleMenu ? `<b>الأصناف دي أمثلة</b> — مش منيو ${r.brand} الحقيقي، وبدون أسعار. أول ما نوصلنا المنيو والأسعار بنحطها هنا بالكامل.` : `<b>المنيو ده نموذج تجريبي</b> — الأصناف والأسعار معمولة كنموذج، وأول ما نستلم منيو ${r.brand} الحقيقي بنستبدله بالكامل.`}</p>`}
+      <p class="menu-note">${sampleMenu ? `<b>الأصناف دي أمثلة</b> — مش منيو ${B} الحقيقي، وبدون أسعار. أول ما نوصلنا المنيو والأسعار بنحطها هنا بالكامل.` : `<b>المنيو ده نموذج تجريبي</b> — الأصناف والأسعار معمولة كنموذج، وأول ما نستلم منيو ${B} الحقيقي بنستبدله بالكامل.`}</p>`}
     </div>
   </section>
 
@@ -801,11 +842,14 @@ ${gallery}
         </div>
         ${placeholders ? "" : `<span class="status open" id="status"><span class="dot"></span> <span id="status-text">مفتوح دلوقتي</span></span>`}
       </div>
-      ${placeholders ? (sampleMenu ? `<div class="hours-card">
+      ${placeholders ? (realHours ? `<div class="hours-card">
+        ${realHours.map(([a, b]) => `<div class="hrow"><b>${a}</b><span>${b}</span></div>`).join("\n        ")}
+      </div>
+      <p class="hours-note">المواعيد دي من صفحة ${B} على الخريطة، وأي تغيير فيها بنحدّثه.</p>` : sampleMenu ? `<div class="hours-card">
         <div class="hrow"><b>السبت — الخميس</b><span>لسه مش متأكدين</span></div>
         <div class="hrow"><b>الجمعة</b><span>لسه مش متأكدين</span></div>
       </div>
-      <p class="hours-note"><b>المواعيد مش متأكدة</b> — أول ما توصلنا مواعيد ${r.brand} الحقيقية بنحطها هنا.</p>` : "") : `<div class="hours-card">
+      <p class="hours-note"><b>المواعيد مش متأكدة</b> — أول ما توصلنا مواعيد ${B} الحقيقية بنحطها هنا.</p>` : "") : `<div class="hours-card">
         ${hrows}
       </div>
       <p class="hours-note"><b>المواعيد دي نموذج تجريبي</b> — أول ما توصلنا مواعيدكم الحقيقية بنحدّثها، وشارة «مفتوح دلوقتي» بتشتغل عليها.</p>`}
@@ -820,7 +864,7 @@ ${gallery}
       </div>
       <div class="loc">
         <div class="loc-card">
-          <div class="loc-line">${ICON.PIN}<div><b>${r.brand}</b><span>${place}</span></div></div>
+          <div class="loc-line">${ICON.PIN}<div><b>${B}</b><span>${place}</span></div></div>
           ${hasPhone ? `<div class="loc-line">${ICON.PHONE}<div><b dir="ltr">${phoneDisp}</b><span>${canWa ? "للحجز والطلب — واتساب متاح" : "للحجز والطلب — اتصال"}</span></div></div>` : ""}
           ${phone2Disp ? `<a class="loc-line" href="tel:+${rawPhone2}">${ICON.PHONE}<div><b dir="ltr">${phone2Disp}</b><span>رقم تاني — اتصال</span></div></a>` : ""}
           ${r.social ? `<a class="loc-line" href="https://www.instagram.com/${r.social}" target="_blank" rel="noopener">${ICON.IG}<div><b dir="ltr">@${r.social}</b><span>إنستجرام</span></div></a>` : ""}
@@ -836,14 +880,14 @@ ${gallery}
 
 <footer>
   <div class="wrap foot-in">
-    <div class="foot-brand">${ICON.FLAME} ${r.brand}</div>
+    <div class="foot-brand">${ICON.FLAME} ${B}</div>
     <div class="socials">
       ${placeholders && !r.social ? "" : social}
       ${canWa ? `<a href="${wa}" target="_blank" rel="noopener" aria-label="واتساب">${ICON.WA}</a>` : ""}
     </div>
     <div class="foot-note">
       ${place}${hasPhone ? " · " + phoneDisp : ""}<br>
-      ${placeholders ? `صفحة تجريبية لـ ${r.brand}. الصور للتوضيح وليست صور المكان.` : `صفحة تجريبية اتعملت مخصوص لـ ${r.brand} — المنيو والصور نماذج للتوضيح وبتتبدل بصور المطعم الحقيقية.`}
+      ${placeholders ? `صفحة تجريبية لـ ${B}. الصور للتوضيح وليست صور المكان.` : `صفحة تجريبية اتعملت مخصوص لـ ${B} — المنيو والصور نماذج للتوضيح وبتتبدل بصور المطعم الحقيقية.`}
     </div>
   </div>
 </footer>
@@ -911,7 +955,7 @@ RESTAURANTS.forEach((r, i) => {
   n++;
 });
 // index of all demos, handy for the user to browse them
-const links = RESTAURANTS.map((r) => `<li><a href="demos/${r.slug}/">${r.brand}</a> — ${r.cl} · ${r.area}</li>`).join("\n");
+const links = RESTAURANTS.map((r) => `<li><a href="demos/${r.slug}/">${esc(r.brand)}</a> — ${r.cl} · ${r.area}</li>`).join("\n");
 fs.writeFileSync(path.join(OUT, "demos", "index.html"),
   `<!doctype html><html lang="ar" dir="rtl"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>الديمو</title><body style="font-family:system-ui;padding:24px;line-height:2"><h1>ديمو المطاعم</h1><ul>${links}</ul>
