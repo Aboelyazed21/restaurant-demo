@@ -633,5 +633,159 @@
    "من المشوى",
    "من المشوى"
   ]
+ },
+ {
+  "slug": "abu-saleh-new-damietta",
+  "brand": "مطاعم ابو صالح",
+  "area": "دمياط الجديدة",
+  "cl": "وجبات سريعة",
+  "phone": "201017929100",
+  "cats": [
+   "burgers",
+   "fried",
+   "sides"
+  ],
+  "pal": 0,
+  "social": "",
+  "placeholders": true,
+  "sampleMenu": true
+ },
+ {
+  "slug": "aroset-el-bahr-suez",
+  "brand": "عروسة البحر",
+  "area": "السويس",
+  "cl": "مأكولات بحرية",
+  "phone": "201115917770",
+  "cats": [
+   "seafood",
+   "sides"
+  ],
+  "pal": 2,
+  "social": "",
+  "placeholders": true,
+  "sampleMenu": true
+ },
+ {
+  "slug": "halqet-el-samak-el-arbaeen-suez",
+  "brand": "حلقة السمك الأربعين",
+  "area": "السويس",
+  "cl": "أسماك ومأكولات بحرية",
+  "phone": "201278615000",
+  "cats": [
+   "seafood",
+   "sides"
+  ],
+  "pal": 3,
+  "social": "",
+  "placeholders": true,
+  "sampleMenu": true
+ },
+ {
+  "slug": "ghazal-hadramout-suez",
+  "brand": "غزال حضرموت",
+  "area": "السويس",
+  "cl": "مطعم يمني",
+  "phone": "201200034046",
+  "cats": [
+   "oriental",
+   "grills"
+  ],
+  "pal": 1,
+  "social": "",
+  "placeholders": true,
+  "sampleMenu": true
+ },
+ {
+  "slug": "grill-and-chill-hurghada",
+  "brand": "Grill & Chill",
+  "area": "الغردقة",
+  "cl": "بار آند جريل",
+  "phone": "201095641044",
+  "cats": [
+   "grills",
+   "sandwiches",
+   "sides"
+  ],
+  "pal": 2,
+  "social": "",
+  "placeholders": true,
+  "sampleMenu": true
+ },
+ {
+  "slug": "la-cantina-hurghada",
+  "brand": "La Cantina Restaurant and Bar",
+  "area": "الغردقة",
+  "cl": "مطعم شرائح لحم",
+  "phone": "201050409060",
+  "cats": [
+   "steak",
+   "sides"
+  ],
+  "pal": 5,
+  "social": "",
+  "placeholders": true,
+  "sampleMenu": true
+ },
+ {
+  "slug": "el-sarsawy-suez",
+  "brand": "السرساوي",
+  "area": "السويس",
+  "cl": "فلافل وفول",
+  "phone": "201551329936",
+  "cats": [
+   "falafel",
+   "sides"
+  ],
+  "pal": 1,
+  "social": "",
+  "placeholders": true,
+  "sampleMenu": true
+ },
+ {
+  "slug": "cafe-supreme-damietta",
+  "brand": "Café Suprême",
+  "area": "دمياط",
+  "cl": "كافيه ومطعم",
+  "phone": "201022226686",
+  "cats": [
+   "coffee_hot",
+   "desserts",
+   "breakfast"
+  ],
+  "pal": 4,
+  "social": "",
+  "placeholders": true,
+  "sampleMenu": true
+ },
+ {
+  "slug": "the-chef-damietta",
+  "brand": "مطعم الشيف the chef",
+  "area": "دمياط",
+  "cl": "مطعم بيتزا",
+  "phone": "201097501007",
+  "cats": [
+   "pizza",
+   "pasta",
+   "sides"
+  ],
+  "pal": 2,
+  "social": "",
+  "placeholders": true,
+  "sampleMenu": true
+ },
+ {
+  "slug": "pasta-code-suez",
+  "brand": "Pasta Code",
+  "area": "السويس",
+  "cl": "مأكولات إيطالية",
+  "phone": "201226600065",
+  "cats": [
+   "pasta",
+   "pizza"
+  ],
+  "pal": 3,
+  "social": "",
+  "placeholders": true,
+  "sampleMenu": true
  }
 ]
