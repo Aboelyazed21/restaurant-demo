@@ -787,5 +787,27 @@
   "social": "",
   "placeholders": true,
   "sampleMenu": true
+ },
+ {
+  "slug": "haram-el-hamam-tanta",
+  "phone": "201200285050",
+  "placeholders": true,
+  "sampleMenu": true
+ },
+ {
+  "slug": "toskanini-tanta",
+  "brand": "Toskanini Café توسكانيني",
+  "area": "طنطا، الغربية",
+  "cl": "كافيه ومطعم",
+  "phone": "201025177036",
+  "cats": [
+   "coffee_hot",
+   "desserts",
+   "breakfast"
+  ],
+  "pal": 4,
+  "social": "",
+  "placeholders": true,
+  "sampleMenu": true
  }
 ]
